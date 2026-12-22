@@ -193,11 +193,11 @@ export default function MobileNavDrawer({ isOpen, onClose, onOpenDemoModal, onOp
 
       {/* Direct Email Contact Link */}
       <a
-        href="mailto:info@alvoratechhq.com"
+        href="mailto:info@noventrl.com"
         className="my-1 py-2.5 px-4 rounded-xl bg-slate-50 border border-slate-200 text-xs font-semibold text-slate-700 hover:text-[#00828B] hover:border-[#00828B] transition-colors flex items-center justify-center gap-2"
       >
         <FiMail className="w-3.5 h-3.5 text-[#00828B]" />
-        <span>info@alvoratechhq.com</span>
+        <span>info@noventrl.com</span>
       </a>
 
       {/* Bottom Action Button */}

@@ -12,7 +12,7 @@ export default function Logo({ size = 'default', className = '' }) {
       {/* Primary Brand Name in White for Dark Backgrounds */}
       <div className="flex items-baseline">
         <span className={`${titleSize} font-black tracking-tight text-white font-sans`}>
-          alvoratech
+          noventrl
         </span>
       </div>
 

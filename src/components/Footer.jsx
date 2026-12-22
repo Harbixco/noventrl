@@ -62,8 +62,8 @@ export default function Footer({ onOpenDemoModal, onOpenFaq }) {
               </li>
               <li className="flex items-center gap-2 text-slate-300 pt-1">
                 <FiMail className="w-3.5 h-3.5 text-[#39AFB9] shrink-0" />
-                <a href="mailto:info@alvoratechhq.com" className="hover:text-white hover:underline transition-colors">
-                  info@alvoratechhq.com
+                <a href="mailto:info@noventrl.com" className="hover:text-white hover:underline transition-colors">
+                  info@noventrl.com
                 </a>
               </li>
               <li className="flex items-center gap-2 text-slate-300">
@@ -138,7 +138,7 @@ export default function Footer({ onOpenDemoModal, onOpenFaq }) {
         {/* Bottom Strip */}
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] font-mono text-slate-400">
           <div>
-            © {new Date().getFullYear()} Alvora Tech (<span className="text-slate-300">alvoratechhq.com</span>). All rights reserved.
+            © {new Date().getFullYear()} Noventrl (<span className="text-slate-300">noventrl.com</span>). All rights reserved.
           </div>
           <div className="flex items-center gap-6">
             <span className="hover:text-slate-300 cursor-pointer">Privacy Policy</span>

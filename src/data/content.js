@@ -143,7 +143,7 @@ export const INDUSTRIES = [
 export const PORTFOLIO_WORKS = [
   {
     id: 'personal-injury',
-    client: 'Alvoratech Personal Injury Counsel',
+    client: 'noventrl Personal Injury Counsel',
     projectName: 'Personal Injury',
     industry: 'Legal & Professional',
     result: '#1 Local Google 3-Pack',
@@ -188,7 +188,7 @@ export const PORTFOLIO_WORKS = [
   },
   {
     id: 'towing-company',
-    client: 'Alvoratech Towing & Recovery',
+    client: 'noventrl Towing & Recovery',
     projectName: 'Towing & Roadside',
     industry: 'Automotive & Emergency Services',
     result: 'Fast 24/7 Dispatch Booking',
@@ -197,7 +197,7 @@ export const PORTFOLIO_WORKS = [
   },
   {
     id: 'tree-removal',
-    client: 'Alvoratech Professional Tree Removal',
+    client: 'noventrl Professional Tree Removal',
     projectName: 'Tree Removal & Care',
     industry: 'Landscaping & Tree Services',
     result: '3.8x Local Inbound Quotes',
@@ -262,7 +262,7 @@ export const PRICING_TIERS = [
 
 export const TESTIMONIALS = [
   {
-    quote: 'Partnering with Alvora Tech gave our practice the consistency we needed. Our inquiries shifted from inconsistent referrals to a steady stream of local patients booking online. The integrated CRM saves our front desk hours every week.',
+    quote: 'Partnering with Noventrl gave our practice the consistency we needed. Our inquiries shifted from inconsistent referrals to a steady stream of local patients booking online. The integrated CRM saves our front desk hours every week.',
     author: 'David Chen',
     role: 'Founder, Chen Architectural Design',
     location: 'Denver, CO',
@@ -286,8 +286,8 @@ export const TESTIMONIALS = [
 
 export const FAQS = [
   {
-    question: 'What is Alvora Tech and what does the platform include?',
-    answer: 'Alvora Tech provides an integrated digital marketing and operations platform for small and medium businesses. We combine custom website design, local search engine optimization (Local SEO), 50+ directory synchronization, and business management software (CRM) with dedicated support.',
+    question: 'What is Noventrl and what does the platform include?',
+    answer: 'Noventrl provides an integrated digital marketing and operations platform for small and medium businesses. We combine custom website design, local search engine optimization (Local SEO), 50+ directory synchronization, and business management software (CRM) with dedicated support.',
   },
   {
     question: 'How quickly does our website and local directory setup launch?',
@@ -302,7 +302,7 @@ export const FAQS = [
     answer: 'Yes, 100%. You own your domain, website assets, brand copy, and customer records. There are no proprietary lock-ins or hidden retention clauses.',
   },
   {
-    question: 'What industries does Alvora Tech work with?',
+    question: 'What industries does Noventrl work with?',
     answer: 'We work with small and medium businesses across Home & Field Services, Health & Medical, Legal & Financial, Specialty Retail, Food & Hospitality, and Personal Care.',
   },
   {

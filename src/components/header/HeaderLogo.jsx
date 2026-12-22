@@ -10,7 +10,7 @@ export default function HeaderLogo({ className = '' }) {
       {/* Primary Brand Name */}
       <div className="flex items-baseline">
         <span className="text-2xl font-black tracking-tight text-[#1E242B] font-sans">
-          alvoratech
+          noventrl
         </span>
       </div>
 

@@ -70,7 +70,7 @@ export default function ProjectModal({ isOpen, onClose }) {
                 Start Your Free Small Business Demo
               </h3>
               <p className="text-xs text-slate-300 mt-1">
-                See how Alvora Tech can elevate your local search visibility, customer bookings, and operations.
+                See how Noventrl can elevate your local search visibility, customer bookings, and operations.
               </p>
             </div>
 

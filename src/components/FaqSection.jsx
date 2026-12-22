@@ -16,8 +16,8 @@ export default function FaqSection({ isOpen, onClose, onOpenDemoModal }) {
   const faqData = [
     {
       category: 'Getting Started',
-      question: 'What is Alvora Tech and what does the platform include?',
-      answer: 'Alvora Tech delivers an integrated digital marketing and operations platform for small businesses. We combine custom website design, local search engine optimization (Local SEO), 50+ directory sync, and all-in-one business management tools with dedicated specialist support.',
+      question: 'What is Noventrl and what does the platform include?',
+      answer: 'Noventrl delivers an integrated digital marketing and operations platform for small businesses. We combine custom website design, local search engine optimization (Local SEO), 50+ directory sync, and all-in-one business management tools with dedicated specialist support.',
     },
     {
       category: 'Getting Started',
