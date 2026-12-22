@@ -1,5 +1,5 @@
 /**
- * ALVORATECH – PREMIUM RESIDENTIAL & COMMERCIAL PAINTING CONTRACTORS
+ * NOVENTRL – PREMIUM RESIDENTIAL & COMMERCIAL PAINTING CONTRACTORS
  * Pure Vanilla JavaScript ES6+ Architecture
  */
 
@@ -388,7 +388,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Update WhatsApp link with prefilled parameters
     if (calcWhatsappBtn) {
       const msg = encodeURIComponent(
-        `Hello Alvoratech! I used your online estimator for ${serviceInfo.label} (~${sqft.toLocaleString()} sq ft). My estimated range is $${minPrice.toLocaleString()} - $${maxPrice.toLocaleString()}. I would like to schedule an on-site consultation!`
+        `Hello NOVENTRL! I used your online estimator for ${serviceInfo.label} (~${sqft.toLocaleString()} sq ft). My estimated range is $${minPrice.toLocaleString()} - $${maxPrice.toLocaleString()}. I would like to schedule an on-site consultation!`
       );
       calcWhatsappBtn.href = `https://wa.me/message/RVTZQMFL7I6OH1?text=${msg}`;
     }
@@ -518,7 +518,7 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      const message = `Hello Alvoratech Painting! I would like to request an estimate consultation:\n` +
+      const message = `Hello NOVENTRL Painting! I would like to request an estimate consultation:\n` +
         `• Name: ${name}\n` +
         `• Phone: ${phone}\n` +
         `• Email: ${email || 'N/A'}\n` +
@@ -531,7 +531,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Reset form and show confirmation
       estimateForm.reset();
-      alert('Thank you! Redirecting you to WhatsApp to connect directly with our Alvoratech painting dispatcher.');
+      alert('Thank you! Redirecting you to WhatsApp to connect directly with our NOVENTRL painting dispatcher.');
     });
   }
 

@@ -58,7 +58,7 @@ export default function Landscaping() {
   useEffect(() => {
     try {
       /**
- * ALVORATECH – Premium Landscaping & Outdoor Living Website
+ * NOVENTRL – Premium Landscaping & Outdoor Living Website
  * Core Interactive JavaScript
  * Modular, vanilla ES6+, fully accessible
  */
@@ -368,7 +368,7 @@ const runInit = () => {
     if (!lightboxModal || !lightboxImg) return;
     lightboxImg.src = imgSrc;
     if (lightboxCaption) {
-      lightboxCaption.textContent = captionText || 'Alvoratech Landscaping Project';
+      lightboxCaption.textContent = captionText || 'NOVENTRL Landscaping Project';
     }
     currentGalleryIndex = index;
     lightboxModal.classList.add('active');
@@ -670,7 +670,7 @@ const runInit = () => {
       const notes = detailsInput && detailsInput.value.trim() ? detailsInput.value.trim() : 'None provided';
 
       const waMessage = 
-        `Hello Alvoratech Landscaping!\n` +
+        `Hello NOVENTRL Landscaping!\n` +
         `I would like to request a free estimate:\n\n` +
         `• Name: ${customerName}\n` +
         `• Phone: ${customerPhone}\n` +
@@ -683,7 +683,7 @@ const runInit = () => {
 
       // Show inline success message
       if (formStatus) {
-        formStatus.textContent = 'Thank you! Redirecting your request directly to Alvoratech WhatsApp...';
+        formStatus.textContent = 'Thank you! Redirecting your request directly to NOVENTRL WhatsApp...';
         formStatus.classList.add('success');
       }
 
@@ -719,7 +719,7 @@ const runInit = () => {
 
   return (
     <div className="landscaping-demo" id="top">
-      <DemoTopBar demoName="Alvoratech Landscaping & Outdoor Living" />
+      <DemoTopBar demoName="NOVENTRL Landscaping & Outdoor Living" />
       
 
   {/* ==========================================================================
@@ -729,14 +729,14 @@ const runInit = () => {
     <div className="container-wide">
       <div className="nav-container">
         {/* Logo */}
-        <a href="#hero" onClick={(e) => navigateTo('home', e)} className="site-logo" aria-label="Alvoratech Home">
+        <a href="#hero" onClick={(e) => navigateTo('home', e)} className="site-logo" aria-label="NOVENTRL Home">
           <div className="logo-icon-box">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
               <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
             </svg>
           </div>
-          <span className="logo-text">ALVORATECH</span>
+          <span className="logo-text">NOVENTRL</span>
         </a>
 
         {/* Desktop Navigation Links */}
@@ -796,7 +796,7 @@ const runInit = () => {
             <h1 style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)', fontWeight: 800, margin: '0', letterSpacing: '-0.02em', color: '#ffffff' }}>
               {currentView === 'services' && 'Our Services & Capabilities'}
               {currentView === 'about' && 'About Us'}
-              {(currentView === 'why-us' || currentView === 'why-choose') && 'Why Homeowners Choose Alvoratech Landscaping'}
+              {(currentView === 'why-us' || currentView === 'why-choose') && 'Why Homeowners Choose NOVENTRL Landscaping'}
               {(currentView === 'portfolio' || currentView === 'gallery') && 'Project Portfolio & Transformations'}
               {currentView === 'faq' && 'Frequently Asked Questions'}
               {currentView === 'contact' && 'Contact & Request Free Quote'}
@@ -825,7 +825,7 @@ const runInit = () => {
               <span className="text-gradient">Elevating Outdoor Living.</span>
             </h1>
             <p className="hero-description">
-              From custom stone patios, retaining walls, and outdoor living spaces to master 3D landscape design and complete grounds maintenance. Alvoratech designs, builds, and maintains outdoor spaces built to endure every season.
+              From custom stone patios, retaining walls, and outdoor living spaces to master 3D landscape design and complete grounds maintenance. NOVENTRL designs, builds, and maintains outdoor spaces built to endure every season.
             </p>
             <div className="hero-actions">
               <a href="#contact" className="btn btn-primary btn-lg">Request Free Estimate</a>
@@ -855,7 +855,7 @@ const runInit = () => {
           {/* Right Column: Visual Feature */}
           <div className="hero-media-wrapper reveal stagger-1">
             <div className="hero-image-container">
-              <img src="/landscaping/assets/images/landscape-hero.jpg" alt="Luxury estate manicured landscaping and architectural hardscaping by Alvoratech" className="hero-image" width="700" height="490" />
+              <img src="/landscaping/assets/images/landscape-hero.jpg" alt="Luxury estate manicured landscaping and architectural hardscaping by NOVENTRL" className="hero-image" width="700" height="490" />
             </div>
           </div>
         </div>
@@ -865,7 +865,7 @@ const runInit = () => {
     {/* ==========================================================================
          4. TRUST INDICATORS (HORIZONTAL VALUE BAR)
          ========================================================================== */}
-    <section className="trust-section" aria-label="Why trust Alvoratech">
+    <section className="trust-section" aria-label="Why trust NOVENTRL">
       <div className="container">
         <div className="trust-grid">
           <div className="trust-item reveal stagger-1">
@@ -932,7 +932,7 @@ const runInit = () => {
           {/* Image Column */}
           <div className="about-media reveal">
             <div className="about-image-wrapper">
-              <img src="/landscaping/assets/images/landscape-about.jpg" alt="Alvoratech landscaping crew performing precision estate planting" className="about-image" width="600" height="490" />
+              <img src="/landscaping/assets/images/landscape-about.jpg" alt="NOVENTRL landscaping crew performing precision estate planting" className="about-image" width="600" height="490" />
             </div>
           </div>
 
@@ -940,7 +940,7 @@ const runInit = () => {
           <div className="about-content reveal stagger-1">
             <h2>Rooted in Craftsmanship. <br />Driven by Precision Outdoor Design.</h2>
             <p>
-              At Alvoratech, we believe your exterior property is an extension of your home's architecture and living space. Founded with a commitment to uncompromised craftsmanship, we combine architectural masonry, custom planting, and efficient irrigation into durable, beautiful outdoor spaces.
+              At NOVENTRL, we believe your exterior property is an extension of your home's architecture and living space. Founded with a commitment to uncompromised craftsmanship, we combine architectural masonry, custom planting, and efficient irrigation into durable, beautiful outdoor spaces.
             </p>
             <p>
               Whether constructing expansive natural bluestone terraces, stabilizing steep slopes with structural retaining walls, or maintaining premier corporate grounds, our team executes every phase with laser precision and courteous professionalism.
@@ -1013,7 +1013,7 @@ const runInit = () => {
                 <div className="testimonial-card">
                   <div className="stars-rating" aria-label="5 stars">★★★★★</div>
                   <blockquote className="testimonial-text">
-                    "Alvoratech transformed our backyard from a sloped, unusable mud pit into an architectural masterpiece. The 3D render preview was exact to the millimeter. Their team worked tirelessly, showed up right on time each morning, and the craftsmanship of the natural stone patio has increased our property value tremendously."
+                    "NOVENTRL transformed our backyard from a sloped, unusable mud pit into an architectural masterpiece. The 3D render preview was exact to the millimeter. Their team worked tirelessly, showed up right on time each morning, and the craftsmanship of the natural stone patio has increased our property value tremendously."
                   </blockquote>
                   <div className="testimonial-author">
                     <span className="author-name">David & Sarah Miller</span>
@@ -1027,7 +1027,7 @@ const runInit = () => {
                 <div className="testimonial-card">
                   <div className="stars-rating" aria-label="5 stars">★★★★★</div>
                   <blockquote className="testimonial-text">
-                    "As a facility director managing an 18-acre corporate park, finding a reliable grounds contractor was always challenging. Alvoratech stepped in with proactive weekly communication, immaculate turf striped lines, and automated smart irrigation that cut our exterior water bill by 32%."
+                    "As a facility director managing an 18-acre corporate park, finding a reliable grounds contractor was always challenging. NOVENTRL stepped in with proactive weekly communication, immaculate turf striped lines, and automated smart irrigation that cut our exterior water bill by 32%."
                   </blockquote>
                   <div className="testimonial-author">
                     <span className="author-name">Marcus Vance</span>
@@ -1041,7 +1041,7 @@ const runInit = () => {
                 <div className="testimonial-card">
                   <div className="stars-rating" aria-label="5 stars">★★★★★</div>
                   <blockquote className="testimonial-text">
-                    "We had a severe grading and water runoff problem that threatened our foundation during heavy rains. Alvoratech engineered a multi-tier retaining wall and French drain network that solved the drainage completely, while creating a stunning tiered botanical garden. Highly recommended!"
+                    "We had a severe grading and water runoff problem that threatened our foundation during heavy rains. NOVENTRL engineered a multi-tier retaining wall and French drain network that solved the drainage completely, while creating a stunning tiered botanical garden. Highly recommended!"
                   </blockquote>
                   <div className="testimonial-author">
                     <span className="author-name">Elena Rostova</span>
@@ -1073,7 +1073,7 @@ const runInit = () => {
       <div className="special-cta-content reveal">
         <h2>Ready to Transform Your Outdoor Living Space?</h2>
         <p>
-          From concept 3D plans to the final stone paver, Alvoratech delivers durable craftsmanship and meticulous landscaping. Speak with our team today for a free on-site design consultation.
+          From concept 3D plans to the final stone paver, NOVENTRL delivers durable craftsmanship and meticulous landscaping. Speak with our team today for a free on-site design consultation.
         </p>
         <div className="hero-actions" style={{"justifyContent":"center"}}>
           <a href="#contact" className="btn btn-primary btn-lg">Request Free Estimate</a>
@@ -1095,7 +1095,7 @@ const runInit = () => {
         <div className="contact-grid">
           {/* Left Column: Contact Information Card */}
           <div className="contact-info-card reveal">
-            <h3>Connect With Alvoratech</h3>
+            <h3>Connect With NOVENTRL</h3>
             <p>Ready to start your landscape journey? Reach out to our design and estimating team directly via phone, WhatsApp, or email.</p>
 
             <div className="contact-channels">
@@ -1122,7 +1122,7 @@ const runInit = () => {
                 </div>
                 <div className="channel-info">
                   <h4>Email Support</h4>
-                  <a href="mailto:info@Alvoratechhq.com" className="channel-link">info@Alvoratechhq.com</a>
+                  <a href="mailto:info@noventrl.com" className="channel-link">info@noventrl.com</a>
                 </div>
               </div>
 
@@ -1246,7 +1246,7 @@ const runInit = () => {
         <div className="section-header reveal">
           <h2>Master Landscaping & Outdoor Living Solutions</h2>
           <p>
-            From bespoke concept design and heavy structural masonry to manicured lawn health and automated nightscapes. Discover how Alvoratech transforms properties.
+            From bespoke concept design and heavy structural masonry to manicured lawn health and automated nightscapes. Discover how NOVENTRL transforms properties.
           </p>
         </div>
 
@@ -1254,13 +1254,13 @@ const runInit = () => {
           {/* Service 1 */}
           <article className="service-card reveal stagger-1">
             <div className="service-image-box">
-              <img src="/landscaping/assets/images/service-design.jpg" alt="Landscape 3D architectural master planning by Alvoratech" className="service-image" loading="lazy" />
+              <img src="/landscaping/assets/images/service-design.jpg" alt="Landscape 3D architectural master planning by NOVENTRL" className="service-image" loading="lazy" />
               <span className="service-badge">Master Plan</span>
             </div>
             <div className="service-content">
               <h3>Landscape Architecture & 3D Design</h3>
               <p>Custom 3D CAD modeling, photorealistic rendering walkthroughs, topographical grading maps, and botanical schedules before ground is broken.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Landscape%20Architecture%20%26%203D%20Design" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Landscape%20Architecture%20%26%203D%20Design" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Design Consultation
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1276,7 +1276,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Custom Hardscaping & Paver Patios</h3>
               <p>Enduring interlocking concrete pavers, natural bluestone terraces, custom stone fire pits, built-in BBQ kitchens, and courtyard walkways.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Custom%20Hardscaping%20%26%20Paver%20Patios" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Custom%20Hardscaping%20%26%20Paver%20Patios" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Hardscape Estimate
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1292,7 +1292,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Retaining Walls & Terraced Grading</h3>
               <p>Engineered segmental block and natural stone retaining walls to stabilize hillsides, halt soil erosion, and unlock usable flat yard space.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Retaining%20Walls%20%26%20Grading" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Retaining%20Walls%20%26%20Grading" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Wall Consultation
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1308,7 +1308,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Lawn Care & Turf Management</h3>
               <p>Seasonal core aeration, overseeding with premium cultivars, slow-release balanced nutrition, targeted weed elimination, and precision mowing.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Lawn%20Care%20%26%20Turf%20Management" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Lawn%20Care%20%26%20Turf%20Management" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Lawn Care Quote
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1324,7 +1324,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Smart Irrigation & French Drains</h3>
               <p>WiFi-connected weather-sensing sprinkler zones, micro-drip plant watering, French drain conduits, and swales to eradicate standing water.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Smart%20Irrigation%20%26%20Drainage" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Smart%20Irrigation%20%26%20Drainage" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Drainage Plan
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1340,7 +1340,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Specimen Tree & Shrub Planting</h3>
               <p>Planting mature shade trees, evergreen privacy screens, ornamental flowering shrubs, seasonal mulch bedding, and deep root fertilization.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Tree%20%26%20Shrub%20Planting" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Tree%20%26%20Shrub%20Planting" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Planting Service
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1356,7 +1356,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Architectural Outdoor Lighting</h3>
               <p>Low-voltage solid brass LED landscape fixtures, tree canopy uplighting, pathway safety illumination, and smart automated twilight timers.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Architectural%20Outdoor%20Lighting" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Architectural%20Outdoor%20Lighting" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Lighting Design
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1372,7 +1372,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Commercial Grounds Maintenance</h3>
               <p>Reliable commercial landscape contracting for corporate campuses, retail plazas, and HOAs with scheduled weekly maintenance and pristine curb appeal.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Commercial%20Grounds%20Maintenance" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Commercial%20Grounds%20Maintenance" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Commercial RFP
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1451,7 +1451,7 @@ const runInit = () => {
           {/* Image Column */}
           <div className="about-media reveal">
             <div className="about-image-wrapper">
-              <img src="/landscaping/assets/images/landscape-about.jpg" alt="Alvoratech landscaping crew performing precision estate planting" className="about-image" width="600" height="490" />
+              <img src="/landscaping/assets/images/landscape-about.jpg" alt="NOVENTRL landscaping crew performing precision estate planting" className="about-image" width="600" height="490" />
             </div>
           </div>
 
@@ -1459,7 +1459,7 @@ const runInit = () => {
           <div className="about-content reveal stagger-1">
             <h2>Rooted in Craftsmanship. <br />Driven by Precision Outdoor Design.</h2>
             <p>
-              At Alvoratech, we believe your exterior property is an extension of your home's architecture and living space. Founded with a commitment to uncompromised craftsmanship, we combine architectural masonry, custom planting, and efficient irrigation into durable, beautiful outdoor spaces.
+              At NOVENTRL, we believe your exterior property is an extension of your home's architecture and living space. Founded with a commitment to uncompromised craftsmanship, we combine architectural masonry, custom planting, and efficient irrigation into durable, beautiful outdoor spaces.
             </p>
             <p>
               Whether constructing expansive natural bluestone terraces, stabilizing steep slopes with structural retaining walls, or maintaining premier corporate grounds, our team executes every phase with laser precision and courteous professionalism.
@@ -1523,12 +1523,12 @@ const runInit = () => {
         <div className="why-grid">
           {/* Left Media */}
           <div className="why-image-wrapper reveal">
-            <img src="/landscaping/assets/images/landscape-why.jpg" alt="Alvoratech modern landscaping machinery and laser leveling grading tools" className="why-image" width="600" height="520" />
+            <img src="/landscaping/assets/images/landscape-why.jpg" alt="NOVENTRL modern landscaping machinery and laser leveling grading tools" className="why-image" width="600" height="520" />
           </div>
 
           {/* Right Content */}
           <div className="why-content reveal stagger-1">
-            <h2>The Alvoratech Standard of Excellence</h2>
+            <h2>The NOVENTRL Standard of Excellence</h2>
             <p>
               We treat outdoor construction with the same discipline, structural engineering, and design nuance typically reserved for interior architectural renovations.
             </p>
@@ -1611,7 +1611,7 @@ const runInit = () => {
         <div className="section-header reveal">
           <h2>Witness the Power of Professional Landscaping</h2>
           <p>
-            Drag the interactive slider handle left and right to reveal the dramatic real-world property transformations executed by Alvoratech's specialized crews.
+            Drag the interactive slider handle left and right to reveal the dramatic real-world property transformations executed by NOVENTRL's specialized crews.
           </p>
           
         </div>
@@ -1629,13 +1629,13 @@ const runInit = () => {
         <div className="ba-slider-container reveal stagger-1" aria-label="Before and after transformation comparison slider">
           {/* After (Background) */}
           <div className="ba-image-wrapper ba-image-after">
-            <img src="/landscaping/assets/images/ba-patio-after.jpg" alt="Backyard transformed after Alvoratech paver patio construction" className="ba-img" />
+            <img src="/landscaping/assets/images/ba-patio-after.jpg" alt="Backyard transformed after NOVENTRL paver patio construction" className="ba-img" />
             <span className="ba-label ba-label-after">AFTER</span>
           </div>
 
           {/* Before (Clipped Foreground) */}
           <div className="ba-image-before">
-            <img src="/landscaping/assets/images/ba-patio-before.jpg" alt="Backyard before Alvoratech landscaping intervention" className="ba-img" />
+            <img src="/landscaping/assets/images/ba-patio-before.jpg" alt="Backyard before NOVENTRL landscaping intervention" className="ba-img" />
             <span className="ba-label ba-label-before">BEFORE</span>
           </div>
 
@@ -1662,7 +1662,7 @@ const runInit = () => {
     </section>
 
     {/* ==========================================================================
-         9. WHY CHOOSE ALVORATECH SECTION
+         9. WHY CHOOSE NOVENTRL SECTION
          ========================================================================== */}
     <section className="section-padding bg-white" id="portfolio">
       <div className="container-wide">
@@ -1832,14 +1832,14 @@ const runInit = () => {
               </div>
             </button>
             <div className="faq-content">
-              <p>Yes. Alvoratech offers comprehensive annual maintenance packages including spring cleanups, core aeration, balanced lawn fertilization, ornamental shrub pruning, mulch replenishment, irrigation winterization and spring startups, and seasonal color rotations.</p>
+              <p>Yes. NOVENTRL offers comprehensive annual maintenance packages including spring cleanups, core aeration, balanced lawn fertilization, ornamental shrub pruning, mulch replenishment, irrigation winterization and spring startups, and seasonal color rotations.</p>
             </div>
           </div>
 
           {/* Item 4 */}
           <div className="faq-item">
             <button className="faq-button" aria-expanded="false">
-              <span>Is Alvoratech fully licensed, bonded, and insured?</span>
+              <span>Is NOVENTRL fully licensed, bonded, and insured?</span>
               <div className="faq-icon">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
               </div>
@@ -1920,7 +1920,7 @@ const runInit = () => {
         <div className="contact-grid">
           {/* Left Column: Contact Information Card */}
           <div className="contact-info-card reveal">
-            <h3>Connect With Alvoratech</h3>
+            <h3>Connect With NOVENTRL</h3>
             <p>Ready to start your landscape journey? Reach out to our design and estimating team directly via phone, WhatsApp, or email.</p>
 
             <div className="contact-channels">
@@ -1947,7 +1947,7 @@ const runInit = () => {
                 </div>
                 <div className="channel-info">
                   <h4>Email Support</h4>
-                  <a href="mailto:info@Alvoratechhq.com" className="channel-link">info@Alvoratechhq.com</a>
+                  <a href="mailto:info@noventrl.com" className="channel-link">info@noventrl.com</a>
                 </div>
               </div>
 
@@ -2075,10 +2075,10 @@ const runInit = () => {
                 <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
               </svg>
             </div>
-            <span className="logo-text">ALVORATECH</span>
+            <span className="logo-text">NOVENTRL</span>
           </a>
           <p>
-            Alvoratech is an elite American landscaping, hardscaping, and grounds management firm dedicated to transforming residential estates and commercial properties through timeless masonry, horticultural science, and 3D architectural design.
+            NOVENTRL is an elite American landscaping, hardscaping, and grounds management firm dedicated to transforming residential estates and commercial properties through timeless masonry, horticultural science, and 3D architectural design.
           </p>
         </div>
 
@@ -2123,7 +2123,7 @@ const runInit = () => {
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
               <polyline points="22,6 12,13 2,6"></polyline>
             </svg>
-            <a href="mailto:info@Alvoratechhq.com" className="footer-link">info@Alvoratechhq.com</a>
+            <a href="mailto:info@noventrl.com" className="footer-link">info@noventrl.com</a>
           </div>
           <div className="footer-contact-item">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" style={{"color":"var(--color-leaf)","flexShrink":"0"}}>
@@ -2236,10 +2236,10 @@ const runInit = () => {
 
       <div className="footer-bottom">
         <div>
-          © 2026 Alvoratech Landscaping & Grounds Care. All rights reserved.
+          © 2026 NOVENTRL Landscaping & Grounds Care. All rights reserved.
         </div>
         <div>
-          Alvoratech Demo • Pittsburgh, PA & Surrounding Areas
+          NOVENTRL Demo • Pittsburgh, PA & Surrounding Areas
         </div>
       </div>
     </div>
@@ -2248,7 +2248,7 @@ const runInit = () => {
   {/* ==========================================================================
        18. FIXED FLOATING WHATSAPP BANNER (STRICT: ONLY WHATSAPP ICON & PHONE NUMBER)
        ========================================================================== */}
-  <a href="https://wa.me/message/RVTZQMFL7I6OH1" target="_blank" rel="noopener noreferrer" className="fixed-whatsapp-banner" aria-label="Chat with Alvoratech on WhatsApp">
+  <a href="https://wa.me/message/RVTZQMFL7I6OH1" target="_blank" rel="noopener noreferrer" className="fixed-whatsapp-banner" aria-label="Chat with NOVENTRL on WhatsApp">
     <svg className="fixed-whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
     </svg>

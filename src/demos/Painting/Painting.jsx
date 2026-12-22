@@ -53,7 +53,7 @@ export default function Painting() {
   useEffect(() => {
     try {
       /**
- * ALVORATECH – PREMIUM RESIDENTIAL & COMMERCIAL PAINTING CONTRACTORS
+ * NOVENTRL – PREMIUM RESIDENTIAL & COMMERCIAL PAINTING CONTRACTORS
  * Pure Vanilla JavaScript ES6+ Architecture
  */
 
@@ -444,7 +444,7 @@ export default function Painting() {
           // Update WhatsApp link with prefilled parameters
           if (calcWhatsappBtn) {
             const msg = encodeURIComponent(
-              `Hello Alvoratech! I used your online estimator for ${serviceInfo.label} (~${sqft.toLocaleString()} sq ft). My estimated range is $${minPrice.toLocaleString()} - $${maxPrice.toLocaleString()}. I would like to schedule an on-site consultation!`
+              `Hello NOVENTRL! I used your online estimator for ${serviceInfo.label} (~${sqft.toLocaleString()} sq ft). My estimated range is $${minPrice.toLocaleString()} - $${maxPrice.toLocaleString()}. I would like to schedule an on-site consultation!`
             );
             calcWhatsappBtn.href = `https://wa.me/message/RVTZQMFL7I6OH1?text=${msg}`;
           }
@@ -574,7 +574,7 @@ export default function Painting() {
               return;
             }
 
-            const message = `Hello Alvoratech Painting! I would like to request an estimate consultation:\n` +
+            const message = `Hello NOVENTRL Painting! I would like to request an estimate consultation:\n` +
               `• Name: ${name}\n` +
               `• Phone: ${phone}\n` +
               `• Email: ${email || 'N/A'}\n` +
@@ -587,7 +587,7 @@ export default function Painting() {
 
             // Reset form and show confirmation
             estimateForm.reset();
-            alert('Thank you! Redirecting you to WhatsApp to connect directly with our Alvoratech painting dispatcher.');
+            alert('Thank you! Redirecting you to WhatsApp to connect directly with our NOVENTRL painting dispatcher.');
           });
         }
 
@@ -600,7 +600,7 @@ export default function Painting() {
 
   return (
     <div className="painting-demo" id="top">
-      <DemoTopBar demoName="Alvoratech Painting Contractors" />
+      <DemoTopBar demoName="NOVENTRL Painting Contractors" />
 
 
       {/* ==========================================================================
@@ -613,7 +613,7 @@ export default function Painting() {
         <div className="container-wide">
           <div className="nav-container">
             {/* Logo */}
-            <a href="#hero" onClick={(e) => navigateTo('home', e)} className="site-logo" aria-label="Alvoratech Home">
+            <a href="#hero" onClick={(e) => navigateTo('home', e)} className="site-logo" aria-label="NOVENTRL Home">
               <div className="logo-icon-box">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M19 11V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h4" />
@@ -623,7 +623,7 @@ export default function Painting() {
                 </svg>
               </div>
               <div>
-                <span className="logo-text">ALVORATECH</span>
+                <span className="logo-text">NOVENTRL</span>
                 <span className="logo-tagline">Painting Contractors</span>
               </div>
             </a>
@@ -750,7 +750,7 @@ export default function Painting() {
               {/* Right Column Image Presentation */}
               <div className="hero-media reveal stagger-2">
                 <div className="hero-image-wrapper">
-                  <img src="/painting/assets/images/hero-painter-roller.jpg?v=10" alt="Alvoratech professional painting contractor rolling crisp interior wall" className="hero-image" loading="eager" />
+                  <img src="/painting/assets/images/hero-painter-roller.jpg?v=10" alt="NOVENTRL professional painting contractor rolling crisp interior wall" className="hero-image" loading="eager" />
                 </div>
               </div>
             </div>
@@ -898,12 +898,12 @@ export default function Painting() {
           <div className="container">
             <div className="why-grid">
               <div className="why-image-card reveal">
-                <img src="/painting/assets/images/about-painter-wall.jpg?v=10" alt="Alvoratech master painting contractor cutting pristine trim lines" className="why-image" loading="lazy" />
+                <img src="/painting/assets/images/about-painter-wall.jpg?v=10" alt="NOVENTRL master painting contractor cutting pristine trim lines" className="why-image" loading="lazy" />
               </div>
               <div className="reveal stagger-1">
                 <h2>Raising the Standard of Residential & Commercial Painting</h2>
                 <p style={{ "fontSize": "1.0625rem", "marginBottom": "1.25rem" }}>
-                  At Alvoratech, painting isn’t just a trade—it’s an architectural discipline. We believe homeowners deserve a contractor who arrives on time, treats their property like a museum, communicates transparently, and leaves behind immaculate, enduring beauty.
+                  At NOVENTRL, painting isn’t just a trade—it’s an architectural discipline. We believe homeowners deserve a contractor who arrives on time, treats their property like a museum, communicates transparently, and leaves behind immaculate, enduring beauty.
                 </p>
                 <p style={{ "marginBottom": "2rem" }}>
                   Our crews are background-checked, fully insured professionals trained in fine lacquer spraying, historical trim preservation, and advanced weather-barrier coatings. We never subcontract your trust to third parties.
@@ -936,7 +936,7 @@ export default function Painting() {
                   <div className="testimonial-card">
                     <div className="test-stars">★★★★★</div>
                     <blockquote className="test-quote">
-                      "Alvoratech transformed our outdated honey-oak kitchen cabinets into flawless factory-smooth white shaker perfection. You cannot see a single brush stroke. They finished on Thursday right on schedule!"
+                      "NOVENTRL transformed our outdated honey-oak kitchen cabinets into flawless factory-smooth white shaker perfection. You cannot see a single brush stroke. They finished on Thursday right on schedule!"
                     </blockquote>
                     <div className="test-author">
                       <h4>Sarah M.</h4>
@@ -948,7 +948,7 @@ export default function Painting() {
                   <div className="testimonial-card">
                     <div className="test-stars">★★★★★</div>
                     <blockquote className="test-quote">
-                      "The level of prep work Alvoratech put into our home exterior was extraordinary. They scraped, sealed, caulked every seam, and applied two coats of Duration. Our house looks brand new!"
+                      "The level of prep work NOVENTRL put into our home exterior was extraordinary. They scraped, sealed, caulked every seam, and applied two coats of Duration. Our house looks brand new!"
                     </blockquote>
                     <div className="test-author">
                       <h4>David & Karen P.</h4>
@@ -960,7 +960,7 @@ export default function Painting() {
                   <div className="testimonial-card">
                     <div className="test-stars">★★★★★</div>
                     <blockquote className="test-quote">
-                      "As a property manager overseeing medical suites, I need painters who are quiet, clean, and use zero-odor low-VOC coatings. Alvoratech worked over the weekend and left the office immaculate."
+                      "As a property manager overseeing medical suites, I need painters who are quiet, clean, and use zero-odor low-VOC coatings. NOVENTRL worked over the weekend and left the office immaculate."
                     </blockquote>
                     <div className="test-author">
                       <h4>Marcus R.</h4>
@@ -1483,13 +1483,13 @@ export default function Painting() {
         </section>
 
         {/* ==========================================================================
-         14. WHY CHOOSE ALVORATECH (4 PILLARS)
+         14. WHY CHOOSE NOVENTRL (4 PILLARS)
          ========================================================================== */}
         <section className="section-padding prep-section" id="prep">
           <div className="container">
             <div className="section-header reveal">
               <h2>Our 5-Step Meticulous Preparation Process</h2>
-              <p>90% of paint failures stem from rushed preparation. At Alvoratech, we spend twice as much time prepping surfaces as we do applying paint.</p>
+              <p>90% of paint failures stem from rushed preparation. At NOVENTRL, we spend twice as much time prepping surfaces as we do applying paint.</p>
             </div>
 
             <div className="prep-grid-5">
@@ -1617,7 +1617,7 @@ export default function Painting() {
               <div className="ba-image-after-wrap" id="ba-after-wrap">
                 <img src="/painting/assets/images/service-cabinet-refinishing.jpg?v=7" alt="After professional spray finish" className="ba-image ba-image-after" id="ba-image-after" />
               </div>
-              <span className="ba-badge ba-badge-after">AFTER ALVORATECH</span>
+              <span className="ba-badge ba-badge-after">AFTER NOVENTRL</span>
 
               {/* Handle */}
               <div className="ba-handle" id="ba-handle">
@@ -1764,12 +1764,12 @@ export default function Painting() {
           <div className="container">
             <div className="why-grid">
               <div className="why-image-card reveal">
-                <img src="/painting/assets/images/about-painter-wall.jpg?v=10" alt="Alvoratech master painting contractor cutting pristine trim lines" className="why-image" loading="lazy" />
+                <img src="/painting/assets/images/about-painter-wall.jpg?v=10" alt="NOVENTRL master painting contractor cutting pristine trim lines" className="why-image" loading="lazy" />
               </div>
               <div className="reveal stagger-1">
                 <h2>Raising the Standard of Residential & Commercial Painting</h2>
                 <p style={{ "fontSize": "1.0625rem", "marginBottom": "1.25rem" }}>
-                  At Alvoratech, painting isn’t just a trade—it’s an architectural discipline. We believe homeowners deserve a contractor who arrives on time, treats their property like a museum, communicates transparently, and leaves behind immaculate, enduring beauty.
+                  At NOVENTRL, painting isn’t just a trade—it’s an architectural discipline. We believe homeowners deserve a contractor who arrives on time, treats their property like a museum, communicates transparently, and leaves behind immaculate, enduring beauty.
                 </p>
                 <p style={{ "marginBottom": "2rem" }}>
                   Our crews are background-checked, fully insured professionals trained in fine lacquer spraying, historical trim preservation, and advanced weather-barrier coatings. We never subcontract your trust to third parties.
@@ -1791,7 +1791,7 @@ export default function Painting() {
             <div className="why-grid">
               {/* Text Pillars */}
               <div className="reveal">
-                <h2>Why Homeowners & Property Managers Choose Alvoratech</h2>
+                <h2>Why Homeowners & Property Managers Choose NOVENTRL</h2>
                 <p style={{ "marginBottom": "2.5rem" }}>
                   We eliminate the common frustrations of working with trade contractors—unreturned calls, messy living rooms, and unexpected price hikes.
                 </p>
@@ -1866,7 +1866,7 @@ export default function Painting() {
                   <div className="testimonial-card">
                     <div className="test-stars">★★★★★</div>
                     <blockquote className="test-quote">
-                      "Alvoratech transformed our outdated honey-oak kitchen cabinets into flawless factory-smooth white shaker perfection. You cannot see a single brush stroke. They finished on Thursday right on schedule!"
+                      "NOVENTRL transformed our outdated honey-oak kitchen cabinets into flawless factory-smooth white shaker perfection. You cannot see a single brush stroke. They finished on Thursday right on schedule!"
                     </blockquote>
                     <div className="test-author">
                       <h4>Sarah M.</h4>
@@ -1878,7 +1878,7 @@ export default function Painting() {
                   <div className="testimonial-card">
                     <div className="test-stars">★★★★★</div>
                     <blockquote className="test-quote">
-                      "The level of prep work Alvoratech put into our home exterior was extraordinary. They scraped, sealed, caulked every seam, and applied two coats of Duration. Our house looks brand new!"
+                      "The level of prep work NOVENTRL put into our home exterior was extraordinary. They scraped, sealed, caulked every seam, and applied two coats of Duration. Our house looks brand new!"
                     </blockquote>
                     <div className="test-author">
                       <h4>David & Karen P.</h4>
@@ -1890,7 +1890,7 @@ export default function Painting() {
                   <div className="testimonial-card">
                     <div className="test-stars">★★★★★</div>
                     <blockquote className="test-quote">
-                      "As a property manager overseeing medical suites, I need painters who are quiet, clean, and use zero-odor low-VOC coatings. Alvoratech worked over the weekend and left the office immaculate."
+                      "As a property manager overseeing medical suites, I need painters who are quiet, clean, and use zero-odor low-VOC coatings. NOVENTRL worked over the weekend and left the office immaculate."
                     </blockquote>
                     <div className="test-author">
                       <h4>Marcus R.</h4>
@@ -2128,7 +2128,7 @@ export default function Painting() {
                   </svg>
                 </div>
                 <div>
-                  <span className="logo-text" style={{ "color": "var(--color-white)" }}>ALVORATECH</span>
+                  <span className="logo-text" style={{ "color": "var(--color-white)" }}>NOVENTRL</span>
                   <span className="logo-tagline">Painting Contractors</span>
                 </div>
               </div>
@@ -2182,7 +2182,7 @@ export default function Painting() {
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
                   <div>
                     <span style={{ "display": "block", "fontSize": "0.75rem", "textTransform": "uppercase", "color": "#64748B" }}>Email Inquiry</span>
-                    <a href="mailto:info@Alvoratechhq.com" style={{ "color": "var(--color-white)", "fontWeight": "600" }}>info@Alvoratechhq.com</a>
+                    <a href="mailto:info@noventrl.com" style={{ "color": "var(--color-white)", "fontWeight": "600" }}>info@noventrl.com</a>
                   </div>
                 </div>
 
@@ -2301,10 +2301,10 @@ export default function Painting() {
 
           <div className="footer-bottom">
             <div>
-              © 2026 Alvoratech Painting Contractors. All rights reserved.
+              © 2026 NOVENTRL Painting Contractors. All rights reserved.
             </div>
             <div>
-              Demonstration Website • Powered by Alvoratech
+              Demonstration Website • Powered by NOVENTRL
             </div>
           </div>
         </div>
@@ -2313,7 +2313,7 @@ export default function Painting() {
       {/* ==========================================================================
        20. STATIC FLOATING WHATSAPP BOTTOM BANNER
        ========================================================================== */}
-      <a href="https://wa.me/message/RVTZQMFL7I6OH1" target="_blank" rel="noopener noreferrer" id="fixed-whatsapp-banner" aria-label="Chat with Alvoratech on WhatsApp">
+      <a href="https://wa.me/message/RVTZQMFL7I6OH1" target="_blank" rel="noopener noreferrer" id="fixed-whatsapp-banner" aria-label="Chat with NOVENTRL on WhatsApp">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
         </svg>

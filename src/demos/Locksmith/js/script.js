@@ -1,5 +1,5 @@
 /**
- * ALVORATECH – 24/7 Locksmith & Emergency Security Services
+ * NOVENTRL – 24/7 Locksmith & Emergency Security Services
  * Core Interactive JavaScript
  * Modular, vanilla ES6+, fully accessible
  */
@@ -300,7 +300,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!lightboxModal || !lightboxImg) return;
     lightboxImg.src = imgSrc;
     if (lightboxCaption) {
-      lightboxCaption.textContent = captionText || 'Alvoratech Locksmith Project';
+      lightboxCaption.textContent = captionText || 'NOVENTRL Locksmith Project';
     }
     lightboxModal.classList.add('active');
     document.body.style.overflow = 'hidden';
@@ -588,7 +588,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const notes = detailsInput && detailsInput.value.trim() ? detailsInput.value.trim() : 'None provided';
 
       const waMessage = 
-        `🚨 LOCKSMITH SERVICE REQUEST - ALVORATECH\n` +
+        `🚨 LOCKSMITH SERVICE REQUEST - NOVENTRL\n` +
         `• Name: ${customerName}\n` +
         `• Phone: ${customerPhone}\n` +
         `• Email: ${customerEmail}\n` +
@@ -599,7 +599,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const waUrl = `https://wa.me/message/RVTZQMFL7I6OH1?text=${encodeURIComponent(waMessage)}`;
 
       if (formStatus) {
-        formStatus.textContent = 'Routing your request to Alvoratech Mobile Dispatch on WhatsApp...';
+        formStatus.textContent = 'Routing your request to NOVENTRL Mobile Dispatch on WhatsApp...';
         formStatus.classList.add('success');
       }
 

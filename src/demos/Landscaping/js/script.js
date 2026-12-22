@@ -1,5 +1,5 @@
 /**
- * ALVORATECH – Premium Landscaping & Outdoor Living Website
+ * NOVENTRL – Premium Landscaping & Outdoor Living Website
  * Core Interactive JavaScript
  * Modular, vanilla ES6+, fully accessible
  */
@@ -307,7 +307,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!lightboxModal || !lightboxImg) return;
     lightboxImg.src = imgSrc;
     if (lightboxCaption) {
-      lightboxCaption.textContent = captionText || 'Alvoratech Landscaping Project';
+      lightboxCaption.textContent = captionText || 'NOVENTRL Landscaping Project';
     }
     currentGalleryIndex = index;
     lightboxModal.classList.add('active');
@@ -609,7 +609,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const notes = detailsInput && detailsInput.value.trim() ? detailsInput.value.trim() : 'None provided';
 
       const waMessage = 
-        `Hello Alvoratech Landscaping!\n` +
+        `Hello NOVENTRL Landscaping!\n` +
         `I would like to request a free estimate:\n\n` +
         `• Name: ${customerName}\n` +
         `• Phone: ${customerPhone}\n` +
@@ -622,7 +622,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Show inline success message
       if (formStatus) {
-        formStatus.textContent = 'Thank you! Redirecting your request directly to Alvoratech WhatsApp...';
+        formStatus.textContent = 'Thank you! Redirecting your request directly to NOVENTRL WhatsApp...';
         formStatus.classList.add('success');
       }
 

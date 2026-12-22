@@ -1,6 +1,6 @@
-# Alvoratech – Premium Landscaping, Hardscaping & Grounds Care Website
+# NOVENTRL – Premium Landscaping, Hardscaping & Grounds Care Website
 
-A custom-designed, responsive, high-converting website built for **Alvoratech**, a premier American residential estate and commercial landscaping company.
+A custom-designed, responsive, high-converting website built for **NOVENTRL**, a premier American residential estate and commercial landscaping company.
 
 This project delivers architectural elegance, rich typography, smooth interactive features, before-and-after transformation comparisons, and direct WhatsApp quote routing.
 
@@ -9,7 +9,7 @@ This project delivers architectural elegance, rich typography, smooth interactiv
 ## 🌿 Project Architecture
 
 ```
-alvoratech/
+NOVENTRL/
 │
 ├── index.html                  # Semantic HTML5, Schema.org LocalBusiness, SEO metadata
 │
@@ -31,7 +31,7 @@ alvoratech/
 ## ✨ Key Features & Components
 
 1. **Top, Middle & Bottom Demo Banners**:
-   - **Top Demo Banner**: Informs visitors immediately that this is a demonstration website for Alvoratech.
+   - **Top Demo Banner**: Informs visitors immediately that this is a demonstration website for NOVENTRL.
    - **Middle Demo Banner**: Highlight banner showcasing what a custom-crafted website achieves for exterior contractors.
    - **Bottom Demo Banner**: Prominent call-to-action preceding the footer with instant WhatsApp engagement.
 
@@ -94,10 +94,10 @@ alvoratech/
 
 ## 📞 Business Information & Constraints
 
-- **Business Name**: Alvoratech
+- **Business Name**: NOVENTRL
 - **WhatsApp / Phone**: `+1 (412) 796-3968`
 - **WhatsApp URL**: `https://wa.me/message/RVTZQMFL7I6OH1`
-- **Email**: `info@Alvoratechhq.com`
+- **Email**: `info@noventrl.com`
 - **Location**: `*` *(strictly asterisk, no invented city/state/zip)*
 
 ---
@@ -108,7 +108,7 @@ No build tools, bundlers, or frameworks required.
 
 1. Clone or navigate to the directory:
    ```bash
-   cd alvoratech
+   cd NOVENTRL
    ```
 2. Open `index.html` directly in any modern web browser:
    - On Windows: Double-click `index.html` or run:

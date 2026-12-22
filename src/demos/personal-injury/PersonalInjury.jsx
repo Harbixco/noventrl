@@ -136,7 +136,7 @@ export default function PersonalInjury() {
   return (
     <div className={`personal-injury-demo ${mobileMenuOpen ? 'menu-open' : ''}`} id="top">
       {/* ── TOP DEMO BAR WITH RETURN BUTTON ── */}
-      <DemoTopBar demoName="Alvoratech Personal Injury Counsel" />
+      <DemoTopBar demoName="NOVENTRL Personal Injury Counsel" />
 
       {/* Utility Bar */}
       <div className="utility-bar">
@@ -147,7 +147,7 @@ export default function PersonalInjury() {
               WhatsApp Only <span>+1 (412) 796-3968</span>
             </a>
             <span className="utility-bar__divider" aria-hidden="true"></span>
-            <a href="#consultation" onClick={(e) => scrollTo(e, 'consultation')}>Email <span>counsel@alvoratechhq.com</span></a>
+            <a href="#consultation" onClick={(e) => scrollTo(e, 'consultation')}>Email <span>counsel@noventrl.com</span></a>
           </div>
         </div>
       </div>
@@ -155,10 +155,10 @@ export default function PersonalInjury() {
       {/* Site Header */}
       <header className="site-header">
         <div className="container header__inner">
-          <a className="brand" href="#home" onClick={(e) => navigateTo('home', e)} aria-label="Alvoratech home">
+          <a className="brand" href="#home" onClick={(e) => navigateTo('home', e)} aria-label="NOVENTRL home">
             <span className="brand__monogram" aria-hidden="true">A</span>
             <span className="brand__name">
-              ALVORATECH
+              NOVENTRL
               <span>PERSONAL INJURY COUNSEL</span>
             </span>
           </a>
@@ -309,7 +309,7 @@ export default function PersonalInjury() {
                 An injury can change the rhythm of your life. The legal process shouldn't make you feel like a number, too.
               </p>
               <p>
-                At Alvoratech, you work directly with dedicated counsel who takes the time to understand your concerns, explain your legal rights, and build a strategic path toward recovery.
+                At NOVENTRL, you work directly with dedicated counsel who takes the time to understand your concerns, explain your legal rights, and build a strategic path toward recovery.
               </p>
               <a className="text-link" href="#about" onClick={(e) => scrollTo(e, 'about')}>
                 Meet your attorney <span aria-hidden="true">→</span>
@@ -377,7 +377,7 @@ export default function PersonalInjury() {
           </div>
         </section>
 
-        {/* ── THE ALVORATECH DIFFERENCE ── */}
+        {/* ── THE NOVENTRL DIFFERENCE ── */}
         <section className="testimonials section-pad" aria-labelledby="testimonial-title">
           <div className="container testimonials__inner">
             <div className="testimonials__aside">
@@ -437,7 +437,7 @@ export default function PersonalInjury() {
               </div>
               <div className="contact-detail">
                 <span>EMAIL</span>
-                <a href="mailto:counsel@alvoratechhq.com">counsel@alvoratechhq.com</a>
+                <a href="mailto:counsel@noventrl.com">counsel@noventrl.com</a>
                 <p>Direct attorney inbox access</p>
               </div>
               <div className="contact-detail">
@@ -790,7 +790,7 @@ export default function PersonalInjury() {
               </div>
               <div className="contact-detail">
                 <span>EMAIL</span>
-                <a href="mailto:counsel@alvoratechhq.com">counsel@alvoratechhq.com</a>
+                <a href="mailto:counsel@noventrl.com">counsel@noventrl.com</a>
                 <p>Direct attorney inbox access</p>
               </div>
               <div className="contact-detail">
@@ -850,7 +850,7 @@ export default function PersonalInjury() {
               </div>
               <div className="contact-detail">
                 <span>EMAIL</span>
-                <a href="mailto:counsel@alvoratechhq.com">counsel@alvoratechhq.com</a>
+                <a href="mailto:counsel@noventrl.com">counsel@noventrl.com</a>
                 <p>Direct attorney inbox access</p>
               </div>
               <div className="contact-detail">
@@ -887,7 +887,7 @@ export default function PersonalInjury() {
             <a className="brand brand--footer" href="#home" onClick={(e) => navigateTo('home', e)}>
               <span className="brand__monogram" aria-hidden="true">A</span>
               <span className="brand__name">
-                ALVORATECH
+                NOVENTRL
                 <span>PERSONAL INJURY COUNSEL</span>
               </span>
             </a>
@@ -907,7 +907,7 @@ export default function PersonalInjury() {
             <a href="https://wa.me/14127963968" target="_blank" rel="noopener noreferrer">
               +1 (412) 796-3968 (WhatsApp Only)
             </a>
-            <a href="mailto:counsel@alvoratechhq.com">counsel@alvoratechhq.com</a>
+            <a href="mailto:counsel@noventrl.com">counsel@noventrl.com</a>
             <p>Suite 400, Metro Legal Plaza</p>
             <a href="#consultation" onClick={(e) => navigateTo('consultation', e)}>Request a consultation ↗</a>
           <div className="footer-social-links" style={{ display: 'flex', alignItems: 'center', gap: '10px', marginTop: '1.25rem' }}>
@@ -1009,13 +1009,13 @@ export default function PersonalInjury() {
           <div className="footer__column footer__disclaimer">
             <h2>Client Template Showcase</h2>
             <p>Designed and built for high-converting legal practices. Optimized for lightning page speed, search ranking visibility, and mobile client bookings.</p>
-            <a href="/" style={{ color: '#dfc28f', fontWeight: 'bold' }}>← Back to Alvora Tech Main Site</a>
+            <a href="/" style={{ color: '#dfc28f', fontWeight: 'bold' }}>← Back to NOVENTRL Main Site</a>
           </div>
         </div>
 
         <div className="footer__bottom" id="legal-disclaimer">
           <div className="container footer__bottom-inner">
-            <p>© {new Date().getFullYear()} Alvoratech · Professional Legal Practice Template</p>
+            <p>© {new Date().getFullYear()} NOVENTRL · Professional Legal Practice Template</p>
             <a href="#home" onClick={(e) => navigateTo('home', e)} className="back-to-top">Back to top ↑</a>
           </div>
         </div>

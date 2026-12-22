@@ -58,7 +58,7 @@ export default function Locksmith() {
   useEffect(() => {
     try {
       /**
- * ALVORATECH – 24/7 Locksmith & Emergency Security Services
+ * NOVENTRL – 24/7 Locksmith & Emergency Security Services
  * Core Interactive JavaScript
  * Modular, vanilla ES6+, fully accessible
  */
@@ -361,7 +361,7 @@ const runInit = () => {
     if (!lightboxModal || !lightboxImg) return;
     lightboxImg.src = imgSrc;
     if (lightboxCaption) {
-      lightboxCaption.textContent = captionText || 'Alvoratech Locksmith Project';
+      lightboxCaption.textContent = captionText || 'NOVENTRL Locksmith Project';
     }
     lightboxModal.classList.add('active');
     document.body.style.overflow = 'hidden';
@@ -649,7 +649,7 @@ const runInit = () => {
       const notes = detailsInput && detailsInput.value.trim() ? detailsInput.value.trim() : 'None provided';
 
       const waMessage = 
-        `LOCKSMITH SERVICE REQUEST - ALVORATECH\n` +
+        `LOCKSMITH SERVICE REQUEST - NOVENTRL\n` +
         `• Name: ${customerName}\n` +
         `• Phone: ${customerPhone}\n` +
         `• Email: ${customerEmail}\n` +
@@ -660,7 +660,7 @@ const runInit = () => {
       const waUrl = `https://wa.me/message/RVTZQMFL7I6OH1?text=${encodeURIComponent(waMessage)}`;
 
       if (formStatus) {
-        formStatus.textContent = 'Routing your request to Alvoratech Mobile Dispatch on WhatsApp...';
+        formStatus.textContent = 'Routing your request to NOVENTRL Mobile Dispatch on WhatsApp...';
         formStatus.classList.add('success');
       }
 
@@ -694,7 +694,7 @@ const runInit = () => {
 
   return (
     <div className="locksmith-demo" id="top">
-      <DemoTopBar demoName="Alvoratech 24/7 Mobile Locksmith" />
+      <DemoTopBar demoName="NOVENTRL 24/7 Mobile Locksmith" />
       
 
   {/* ==========================================================================
@@ -709,7 +709,7 @@ const runInit = () => {
     <div className="container-wide">
       <div className="nav-container">
         {/* Logo */}
-        <a href="#hero" onClick={(e) => navigateTo('home', e)} className="site-logo" aria-label="Alvoratech Home">
+        <a href="#hero" onClick={(e) => navigateTo('home', e)} className="site-logo" aria-label="NOVENTRL Home">
           <div className="logo-icon-box">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
@@ -717,7 +717,7 @@ const runInit = () => {
               <path d="M12 14v3"/>
             </svg>
           </div>
-          <span className="logo-text">ALVORATECH</span>
+          <span className="logo-text">NOVENTRL</span>
         </a>
 
         {/* Desktop Navigation Links */}
@@ -785,7 +785,7 @@ const runInit = () => {
           <div style={{ maxWidth: '850px', margin: '0 auto' }}>
             <h1 style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)', fontWeight: 800, margin: '0', letterSpacing: '-0.02em', color: '#ffffff' }}>
               {currentView === 'services' && 'Emergency Locksmith & Security Services'}
-              {currentView === 'about' && 'About Alvoratech Master Locksmiths'}
+              {currentView === 'about' && 'About NOVENTRL Master Locksmiths'}
               {(currentView === 'why-us' || currentView === 'why-choose') && 'Why Homeowners & Drivers Trust Us'}
               {(currentView === 'portfolio' || currentView === 'gallery') && 'Completed Work & Lock Installations'}
               {currentView === 'faq' && 'Frequently Asked Questions'}
@@ -847,7 +847,7 @@ const runInit = () => {
           {/* Right Column */}
           <div className="hero-media-wrapper reveal stagger-1">
             <div className="hero-image-container">
-              <img src="/locksmith/assets/images/lock-hero.jpg" alt="Professional Alvoratech mobile locksmith technician working on security door lock" className="hero-image" width="700" height="490" />
+              <img src="/locksmith/assets/images/lock-hero.jpg" alt="Professional NOVENTRL mobile locksmith technician working on security door lock" className="hero-image" width="700" height="490" />
             </div>
           </div>
         </div>
@@ -857,7 +857,7 @@ const runInit = () => {
     {/* ==========================================================================
          4. TRUST INDICATORS (HORIZONTAL VALUE BAR)
          ========================================================================== */}
-    <section className="trust-section" aria-label="Why trust Alvoratech Locksmith">
+    <section className="trust-section" aria-label="Why trust NOVENTRL Locksmith">
       <div className="container">
         <div className="trust-grid">
           <div className="trust-item reveal stagger-1">
@@ -923,7 +923,7 @@ const runInit = () => {
           {/* Image Column */}
           <div className="about-media reveal">
             <div className="about-image-wrapper">
-              <img src="/locksmith/assets/images/lock-about.jpg" alt="Alvoratech certified locksmith master pinning a brass cylinder in mobile workshop" className="about-image" width="600" height="490" />
+              <img src="/locksmith/assets/images/lock-about.jpg" alt="NOVENTRL certified locksmith master pinning a brass cylinder in mobile workshop" className="about-image" width="600" height="490" />
             </div>
           </div>
 
@@ -931,7 +931,7 @@ const runInit = () => {
           <div className="about-content reveal stagger-1">
             <h2>Integrity in Every Keyway. <br />Protection When You Need It Most.</h2>
             <p>
-              In an industry plagued by lead-generation mills and scam operators quoting low call-out fees only to drill out locks, Alvoratech was founded on unshakeable integrity, transparent pricing, and master-level locksmithing skills.
+              In an industry plagued by lead-generation mills and scam operators quoting low call-out fees only to drill out locks, NOVENTRL was founded on unshakeable integrity, transparent pricing, and master-level locksmithing skills.
             </p>
             <p>
               Every mobile unit in our fleet functions as a complete roadside security laboratory: equipped with computer-guided laser key cutters, transponder EEPROM programmers, high-security lock cylinders, and non-destructive bypass tools. We prioritize picking, decoding, and rekeying your existing hardware before ever recommending replacement.
@@ -1010,7 +1010,7 @@ const runInit = () => {
                 <div className="testimonial-card">
                   <div className="stars-rating" aria-label="5 stars">★★★★★</div>
                   <blockquote className="testimonial-text">
-                    "I was locked out of my car at midnight outside a shopping plaza in freezing weather. Alvoratech had a technician on-site in 22 minutes! He unlocked my car in under two minutes without a single scratch on the weatherstripping, and charged the exact flat rate quoted on the phone. Incredible service."
+                    "I was locked out of my car at midnight outside a shopping plaza in freezing weather. NOVENTRL had a technician on-site in 22 minutes! He unlocked my car in under two minutes without a single scratch on the weatherstripping, and charged the exact flat rate quoted on the phone. Incredible service."
                   </blockquote>
                   <div className="testimonial-author">
                     <span className="author-name">Sarah Jenkins</span>
@@ -1024,7 +1024,7 @@ const runInit = () => {
                 <div className="testimonial-card">
                   <div className="stars-rating" aria-label="5 stars">★★★★★</div>
                   <blockquote className="testimonial-text">
-                    "We recently purchased a home and wanted all exterior locks rekeyed to a single master key, plus a biometric smart deadbolt on the front door. Alvoratech did the whole house in under two hours, explained the app setup clearly, and gave us extra laser-cut spare keys on the spot."
+                    "We recently purchased a home and wanted all exterior locks rekeyed to a single master key, plus a biometric smart deadbolt on the front door. NOVENTRL did the whole house in under two hours, explained the app setup clearly, and gave us extra laser-cut spare keys on the spot."
                   </blockquote>
                   <div className="testimonial-author">
                     <span className="author-name">Brian & Michelle Ross</span>
@@ -1038,7 +1038,7 @@ const runInit = () => {
                 <div className="testimonial-card">
                   <div className="stars-rating" aria-label="5 stars">★★★★★</div>
                   <blockquote className="testimonial-text">
-                    "As a commercial property manager handling a 14-unit retail center, security compliance is vital. Alvoratech installed panic bars on all rear exits and established a restricted master key system that prevents unauthorized key duplication. True professionals."
+                    "As a commercial property manager handling a 14-unit retail center, security compliance is vital. NOVENTRL installed panic bars on all rear exits and established a restricted master key system that prevents unauthorized key duplication. True professionals."
                   </blockquote>
                   <div className="testimonial-author">
                     <span className="author-name">Arthur Montgomery</span>
@@ -1070,7 +1070,7 @@ const runInit = () => {
       <div className="special-cta-content reveal">
         <h2>Never Stay Stranded. Security is Just One Call Away.</h2>
         <p>
-          Whether facing an emergency midnight lockout, broken car key, or needing commercial access control installation. Alvoratech's certified technicians are dispatched immediately with 15–30 minute arrival.
+          Whether facing an emergency midnight lockout, broken car key, or needing commercial access control installation. NOVENTRL's certified technicians are dispatched immediately with 15–30 minute arrival.
         </p>
         <div className="hero-actions" style={{"justifyContent":"center"}}>
           <a href="tel:+14127963968" className="btn btn-primary btn-lg">
@@ -1095,7 +1095,7 @@ const runInit = () => {
         <div className="contact-grid">
           {/* Left Column: Contact Info Card */}
           <div className="contact-info-card reveal">
-            <h3>Connect With Alvoratech Dispatch</h3>
+            <h3>Connect With NOVENTRL Dispatch</h3>
             <p>Need urgent mobile assistance or want to schedule a commercial security audit? Reach our certified dispatchers directly via phone, WhatsApp, or email.</p>
 
             <div className="contact-channels">
@@ -1122,7 +1122,7 @@ const runInit = () => {
                 </div>
                 <div className="channel-info">
                   <h4>Email Dispatch</h4>
-                  <a href="mailto:info@Alvoratechhq.com" className="channel-link">info@Alvoratechhq.com</a>
+                  <a href="mailto:info@noventrl.com" className="channel-link">info@noventrl.com</a>
                 </div>
               </div>
 
@@ -1276,7 +1276,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Car Key Replacement & Fobs</h3>
               <p>On-site high-security laser key cutting, transponder chip programming, smart proximity push-to-start fobs, and remote keyless entry pairing.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I%20need%20a%20replacement%20car%20key%20or%20smart%20fob" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I%20need%20a%20replacement%20car%20key%20or%20smart%20fob" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Car Key Service
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1292,7 +1292,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Lock Rekeying & Keyway Pinning</h3>
               <p>Moved into a new home or changed tenants? Keep your existing hardware while changing internal brass pins so old keys will never work again.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Lock%20Rekeying%20Services" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Lock%20Rekeying%20Services" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Rekey Quote
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1308,7 +1308,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Smart Locks & Deadbolts</h3>
               <p>Upgrade to ANSI Grade 1 high-security deadbolts, biometric fingerprint entry, WiFi touchscreen keypads, and integrated home automation locks.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Smart%20Lock%20Installation" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Smart%20Lock%20Installation" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Smart Lock Upgrade
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1324,7 +1324,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Panic Bars & Exit Hardware</h3>
               <p>OSHA, ADA, and NFPA life-safety compliant commercial push bars, delayed egress devices, heavy-duty door closers, and mortise lock sets.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I%20need%20Commercial%20Panic%20Bar%20or%20Exit%20Hardware" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I%20need%20Commercial%20Panic%20Bar%20or%20Exit%20Hardware" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Exit Device Service
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1340,7 +1340,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Access Control & Keycard Entry</h3>
               <p>Keyless electronic access for retail, warehouses, and corporate facilities. Magnetic shear locks, RFID badge scanners, and cloud audit logging.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Electronic%20Access%20Control" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Electronic%20Access%20Control" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Access Consultation
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1356,7 +1356,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Broken Key Extraction & Ignition</h3>
               <p>Precision micro-extraction of snapped keys from automotive ignitions and door locks without cylinder destruction, plus tumbler rebuilds.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I%20have%20a%20broken%20key%20or%20ignition%20problem" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I%20have%20a%20broken%20key%20or%20ignition%20problem" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Ignition Service
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1372,7 +1372,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Safe Cracking & Digital Upgrades</h3>
               <p>Lost combination or jammed mechanical dial? Certified safe technicians handle manipulation, electronic retrofits, and high-security lockouts.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I%20need%20Safe%20Cracking%20or%20Servicing" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I%20need%20Safe%20Cracking%20or%20Servicing" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Safe Specialist
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1456,7 +1456,7 @@ const runInit = () => {
           {/* Image Column */}
           <div className="about-media reveal">
             <div className="about-image-wrapper">
-              <img src="/locksmith/assets/images/lock-about.jpg" alt="Alvoratech certified locksmith master pinning a brass cylinder in mobile workshop" className="about-image" width="600" height="490" />
+              <img src="/locksmith/assets/images/lock-about.jpg" alt="NOVENTRL certified locksmith master pinning a brass cylinder in mobile workshop" className="about-image" width="600" height="490" />
             </div>
           </div>
 
@@ -1464,7 +1464,7 @@ const runInit = () => {
           <div className="about-content reveal stagger-1">
             <h2>Integrity in Every Keyway. <br />Protection When You Need It Most.</h2>
             <p>
-              In an industry plagued by lead-generation mills and scam operators quoting low call-out fees only to drill out locks, Alvoratech was founded on unshakeable integrity, transparent pricing, and master-level locksmithing skills.
+              In an industry plagued by lead-generation mills and scam operators quoting low call-out fees only to drill out locks, NOVENTRL was founded on unshakeable integrity, transparent pricing, and master-level locksmithing skills.
             </p>
             <p>
               Every mobile unit in our fleet functions as a complete roadside security laboratory: equipped with computer-guided laser key cutters, transponder EEPROM programmers, high-security lock cylinders, and non-destructive bypass tools. We prioritize picking, decoding, and rekeying your existing hardware before ever recommending replacement.
@@ -1533,7 +1533,7 @@ const runInit = () => {
         <div className="why-grid">
           {/* Left Media */}
           <div className="why-image-wrapper reveal">
-            <img src="/locksmith/assets/images/lock-why.jpg" alt="Alvoratech professional locksmith equipment and laser cutting keys" className="why-image" width="600" height="520" />
+            <img src="/locksmith/assets/images/lock-why.jpg" alt="NOVENTRL professional locksmith equipment and laser cutting keys" className="why-image" width="600" height="520" />
           </div>
 
           {/* Right Content */}
@@ -1639,13 +1639,13 @@ const runInit = () => {
         <div className="ba-slider-container reveal stagger-1" aria-label="Before and after security transformation comparison slider">
           {/* After (Background) */}
           <div className="ba-image-wrapper ba-image-after">
-            <img src="/locksmith/assets/images/ba-door-after.jpg" alt="ANSI Grade 1 Smart Deadbolt installed after Alvoratech upgrade" className="ba-img" />
+            <img src="/locksmith/assets/images/ba-door-after.jpg" alt="ANSI Grade 1 Smart Deadbolt installed after NOVENTRL upgrade" className="ba-img" />
             <span className="ba-label ba-label-after">AFTER (SECURED)</span>
           </div>
 
           {/* Before (Clipped Foreground) */}
           <div className="ba-image-before">
-            <img src="/locksmith/assets/images/ba-door-before.jpg" alt="Loose builder deadbolt before Alvoratech locksmith upgrade" className="ba-img" />
+            <img src="/locksmith/assets/images/ba-door-before.jpg" alt="Loose builder deadbolt before NOVENTRL locksmith upgrade" className="ba-img" />
             <span className="ba-label ba-label-before">BEFORE (VULNERABLE)</span>
           </div>
 
@@ -1732,7 +1732,7 @@ const runInit = () => {
     </section>
 
     {/* ==========================================================================
-         10. WHY CHOOSE ALVORATECH SECTION
+         10. WHY CHOOSE NOVENTRL SECTION
          ========================================================================== */}
     <section className="section-padding bg-light" id="portfolio">
       <div className="container-wide">
@@ -1870,7 +1870,7 @@ const runInit = () => {
           {/* Item 1 */}
           <div className="faq-item">
             <button className="faq-button" aria-expanded="false">
-              <span>How quickly can an Alvoratech mobile locksmith arrive at my location?</span>
+              <span>How quickly can an NOVENTRL mobile locksmith arrive at my location?</span>
               <div className="faq-icon">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
               </div>
@@ -1928,7 +1928,7 @@ const runInit = () => {
               </div>
             </button>
             <div className="faq-content">
-              <p>Always. Unlike scam operators who quote \$15 to \$29 just to show up and inflate the bill to \$300+, Alvoratech provides clear, honest, all-inclusive flat pricing upfront. No hidden travel surcharges, no surprise service fees.</p>
+              <p>Always. Unlike scam operators who quote \$15 to \$29 just to show up and inflate the bill to \$300+, NOVENTRL provides clear, honest, all-inclusive flat pricing upfront. No hidden travel surcharges, no surprise service fees.</p>
             </div>
           </div>
 
@@ -1990,7 +1990,7 @@ const runInit = () => {
         <div className="contact-grid">
           {/* Left Column: Contact Info Card */}
           <div className="contact-info-card reveal">
-            <h3>Connect With Alvoratech Dispatch</h3>
+            <h3>Connect With NOVENTRL Dispatch</h3>
             <p>Need urgent mobile assistance or want to schedule a commercial security audit? Reach our certified dispatchers directly via phone, WhatsApp, or email.</p>
 
             <div className="contact-channels">
@@ -2017,7 +2017,7 @@ const runInit = () => {
                 </div>
                 <div className="channel-info">
                   <h4>Email Dispatch</h4>
-                  <a href="mailto:info@Alvoratechhq.com" className="channel-link">info@Alvoratechhq.com</a>
+                  <a href="mailto:info@noventrl.com" className="channel-link">info@noventrl.com</a>
                 </div>
               </div>
 
@@ -2146,10 +2146,10 @@ const runInit = () => {
                 <path d="M12 14v3"/>
               </svg>
             </div>
-            <span className="logo-text">ALVORATECH</span>
+            <span className="logo-text">NOVENTRL</span>
           </a>
           <p>
-            Alvoratech is an elite American mobile locksmith and physical security company specializing in 24/7 emergency lockouts, automotive transponder keys, commercial panic hardware, lock rekeying, and high-security access control.
+            NOVENTRL is an elite American mobile locksmith and physical security company specializing in 24/7 emergency lockouts, automotive transponder keys, commercial panic hardware, lock rekeying, and high-security access control.
           </p>
         </div>
 
@@ -2194,7 +2194,7 @@ const runInit = () => {
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
               <polyline points="22,6 12,13 2,6"></polyline>
             </svg>
-            <a href="mailto:info@Alvoratechhq.com" className="footer-link">info@Alvoratechhq.com</a>
+            <a href="mailto:info@noventrl.com" className="footer-link">info@noventrl.com</a>
           </div>
           <div className="footer-contact-item">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" style={{"color":"var(--color-amber)","flexShrink":"0"}}>
@@ -2307,10 +2307,10 @@ const runInit = () => {
 
       <div className="footer-bottom">
         <div>
-          © 2026 Alvoratech Locksmith & Security Services. All rights reserved.
+          © 2026 NOVENTRL Locksmith & Security Services. All rights reserved.
         </div>
         <div>
-          Alvoratech Demo • Pittsburgh, PA & Surrounding Areas
+          NOVENTRL Demo • Pittsburgh, PA & Surrounding Areas
         </div>
       </div>
     </div>
@@ -2319,7 +2319,7 @@ const runInit = () => {
   {/* ==========================================================================
        19. FIXED FLOATING WHATSAPP BANNER (STRICT: ONLY WHATSAPP ICON & PHONE NUMBER)
        ========================================================================== */}
-  <a href="https://wa.me/message/RVTZQMFL7I6OH1" target="_blank" rel="noopener noreferrer" className="fixed-whatsapp-banner" aria-label="Chat with Alvoratech on WhatsApp">
+  <a href="https://wa.me/message/RVTZQMFL7I6OH1" target="_blank" rel="noopener noreferrer" className="fixed-whatsapp-banner" aria-label="Chat with NOVENTRL on WhatsApp">
     <svg className="fixed-whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
     </svg>

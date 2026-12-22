@@ -1,5 +1,5 @@
 /**
- * ALVORATECH – Premium Flooring Installation & Refinishing Website
+ * NOVENTRL – Premium Flooring Installation & Refinishing Website
  * Core Interactive JavaScript
  * Modular, vanilla ES6+, fully accessible
  */
@@ -300,7 +300,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!lightboxModal || !lightboxImg) return;
     lightboxImg.src = imgSrc;
     if (lightboxCaption) {
-      lightboxCaption.textContent = captionText || 'Alvoratech Flooring Project';
+      lightboxCaption.textContent = captionText || 'NOVENTRL Flooring Project';
     }
     lightboxModal.classList.add('active');
     document.body.style.overflow = 'hidden';
@@ -588,7 +588,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const notes = roomDetails && roomDetails.value.trim() ? roomDetails.value.trim() : 'None provided';
 
       const waMessage = 
-        `Hello Alvoratech Flooring!\n` +
+        `Hello NOVENTRL Flooring!\n` +
         `I would like to schedule an In-Home Estimate:\n\n` +
         `• Name: ${customerName}\n` +
         `• Phone: ${customerPhone}\n` +
@@ -600,7 +600,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const waUrl = `https://wa.me/message/RVTZQMFL7I6OH1?text=${encodeURIComponent(waMessage)}`;
 
       if (formStatus) {
-        formStatus.textContent = 'Thank you! Redirecting your request directly to Alvoratech WhatsApp...';
+        formStatus.textContent = 'Thank you! Redirecting your request directly to NOVENTRL WhatsApp...';
         formStatus.classList.add('success');
       }
 

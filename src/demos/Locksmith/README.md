@@ -1,16 +1,16 @@
-# ALVORATECH – 24/7 Mobile Locksmith & Emergency Security Services
+# NOVENTRL – 24/7 Mobile Locksmith & Emergency Security Services
 
-A custom-designed, high-converting, responsive website built for **Alvoratech**, a premier 24/7 mobile locksmith and security hardware installation service. Built exclusively with **HTML5, CSS3, and Vanilla JavaScript (ES6+)** without any external UI frameworks or third-party dependencies.
+A custom-designed, high-converting, responsive website built for **NOVENTRL**, a premier 24/7 mobile locksmith and security hardware installation service. Built exclusively with **HTML5, CSS3, and Vanilla JavaScript (ES6+)** without any external UI frameworks or third-party dependencies.
 
 ---
 
 ## 🔐 Project Overview
 
-- **Business Name:** Alvoratech
+- **Business Name:** NOVENTRL
 - **Industry:** 24/7 Emergency Mobile Locksmith, Automotive Key Replacement, Residential Security & Commercial Access Control
 - **Phone / Emergency Hotline:** `+1 (412) 796-3968`
 - **WhatsApp Direct Channel:** [https://wa.me/message/RVTZQMFL7I6OH1](https://wa.me/message/RVTZQMFL7I6OH1)
-- **Email:** `info@Alvoratechhq.com`
+- **Email:** `info@noventrl.com`
 - **Location:** `*`
 - **Design Aesthetic:** High-authority Tactical Midnight Navy (`#0A192F` / `#050C16`) accented with High-Visibility Emergency Amber (`#F59E0B` / `#D97706`), Electric Trust Cyan (`#06B6D4`), and Clean Slate (`#F8FAFC`).
 
@@ -19,7 +19,7 @@ A custom-designed, high-converting, responsive website built for **Alvoratech**,
 ## 📁 Project Structure
 
 ```text
-alvoratech/
+NOVENTRL/
 │
 ├── index.html              # Main HTML5 document (Semantic, Schema.org LocalBusiness, SEO metadata)
 │
@@ -90,7 +90,7 @@ To run with an HTTP server:
 
 ```powershell
 # Using Python
-cd c:\Users\HP\Desktop\Templates\alvoratech
+cd c:\Users\HP\Desktop\Templates\NOVENTRL
 python -m http.server 8000
 ```
 Then visit `http://localhost:8000` in your web browser.
@@ -99,6 +99,6 @@ Then visit `http://localhost:8000` in your web browser.
 
 ## 🛡️ Adherence to Strict Constraints
 - **Frameworks:** 100% Vanilla HTML5, CSS3, and ES6+ JavaScript. No React, Vue, jQuery, or Bootstrap.
-- **Contact Info:** All phone links use `tel:+14127963968`, all WhatsApp links use `https://wa.me/message/RVTZQMFL7I6OH1`, and email links use `mailto:info@Alvoratechhq.com`.
+- **Contact Info:** All phone links use `tel:+14127963968`, all WhatsApp links use `https://wa.me/message/RVTZQMFL7I6OH1`, and email links use `mailto:info@noventrl.com`.
 - **Location:** Stated strictly as `*` without invented cities or addresses.
 - **Images:** All 30 image assets are stored locally within `assets/images/`.

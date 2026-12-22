@@ -58,7 +58,7 @@ export default function Flooring() {
   useEffect(() => {
     try {
       /**
- * ALVORATECH – Premium Flooring Installation & Refinishing Website
+ * NOVENTRL – Premium Flooring Installation & Refinishing Website
  * Core Interactive JavaScript
  * Modular, vanilla ES6+, fully accessible
  */
@@ -361,7 +361,7 @@ const runInit = () => {
     if (!lightboxModal || !lightboxImg) return;
     lightboxImg.src = imgSrc;
     if (lightboxCaption) {
-      lightboxCaption.textContent = captionText || 'Alvoratech Flooring Project';
+      lightboxCaption.textContent = captionText || 'NOVENTRL Flooring Project';
     }
     lightboxModal.classList.add('active');
     document.body.style.overflow = 'hidden';
@@ -649,7 +649,7 @@ const runInit = () => {
       const notes = roomDetails && roomDetails.value.trim() ? roomDetails.value.trim() : 'None provided';
 
       const waMessage = 
-        `Hello Alvoratech Flooring!\n` +
+        `Hello NOVENTRL Flooring!\n` +
         `I would like to schedule an In-Home Estimate:\n\n` +
         `• Name: ${customerName}\n` +
         `• Phone: ${customerPhone}\n` +
@@ -661,7 +661,7 @@ const runInit = () => {
       const waUrl = `https://wa.me/message/RVTZQMFL7I6OH1?text=${encodeURIComponent(waMessage)}`;
 
       if (formStatus) {
-        formStatus.textContent = 'Thank you! Redirecting your request directly to Alvoratech WhatsApp...';
+        formStatus.textContent = 'Thank you! Redirecting your request directly to NOVENTRL WhatsApp...';
         formStatus.classList.add('success');
       }
 
@@ -695,7 +695,7 @@ const runInit = () => {
 
   return (
     <div className="flooring-demo" id="top">
-      <DemoTopBar demoName="Alvoratech Flooring Specialists" />
+      <DemoTopBar demoName="NOVENTRL Flooring Specialists" />
       
 
   {/* ==========================================================================
@@ -705,7 +705,7 @@ const runInit = () => {
     <div className="container-wide">
       <div className="nav-container">
         {/* Logo */}
-        <a href="#hero" onClick={(e) => navigateTo('home', e)} className="site-logo" aria-label="Alvoratech Home">
+        <a href="#hero" onClick={(e) => navigateTo('home', e)} className="site-logo" aria-label="NOVENTRL Home">
           <div className="logo-icon-box">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M3 3h18v18H3z"/>
@@ -716,7 +716,7 @@ const runInit = () => {
               <path d="M9 15v6"/>
             </svg>
           </div>
-          <span className="logo-text">ALVORATECH</span>
+          <span className="logo-text">NOVENTRL</span>
         </a>
 
         {/* Desktop Navigation Links */}
@@ -810,7 +810,7 @@ const runInit = () => {
               <span className="text-gradient">Timeless Craftsmanship.</span>
             </h1>
             <p className="hero-description">
-              From luxury wide-plank hardwood and 100% waterproof luxury vinyl plank (LVP) to artisan tile and 99.8% dustless hardwood refinishing. Alvoratech brings over 200 physical samples straight to your home lighting with precision laser installation.
+              From luxury wide-plank hardwood and 100% waterproof luxury vinyl plank (LVP) to artisan tile and 99.8% dustless hardwood refinishing. NOVENTRL brings over 200 physical samples straight to your home lighting with precision laser installation.
             </p>
             <div className="hero-actions">
               <a href="#contact" className="btn btn-primary btn-lg">Schedule In-Home Estimate</a>
@@ -840,7 +840,7 @@ const runInit = () => {
           {/* Right Column */}
           <div className="hero-media-wrapper reveal stagger-1">
             <div className="hero-image-container">
-              <img src="/flooring/assets/images/floor-hero.jpg" alt="Luxury European wide-plank white oak hardwood floor by Alvoratech" className="hero-image" width="700" height="490" />
+              <img src="/flooring/assets/images/floor-hero.jpg" alt="Luxury European wide-plank white oak hardwood floor by NOVENTRL" className="hero-image" width="700" height="490" />
             </div>
           </div>
         </div>
@@ -850,7 +850,7 @@ const runInit = () => {
     {/* ==========================================================================
          4. TRUST INDICATORS (HORIZONTAL VALUE BAR)
          ========================================================================== */}
-    <section className="trust-section" aria-label="Why trust Alvoratech Flooring">
+    <section className="trust-section" aria-label="Why trust NOVENTRL Flooring">
       <div className="container">
         <div className="trust-grid">
           <div className="trust-item reveal stagger-1">
@@ -918,7 +918,7 @@ const runInit = () => {
           {/* Image Column */}
           <div className="about-media reveal">
             <div className="about-image-wrapper">
-              <img src="/flooring/assets/images/floor-about.jpg" alt="Alvoratech master craftsman laying architectural hardwood planks" className="about-image" width="600" height="490" />
+              <img src="/flooring/assets/images/floor-about.jpg" alt="NOVENTRL master craftsman laying architectural hardwood planks" className="about-image" width="600" height="490" />
             </div>
           </div>
 
@@ -926,7 +926,7 @@ const runInit = () => {
           <div className="about-content reveal stagger-1">
             <h2>Architectural Precision. <br />Crafted From The Foundation Up.</h2>
             <p>
-              At Alvoratech, we know that breathtaking floors begin beneath the surface. While typical contractors rush to lay planks over irregular subfloors, our master installers conduct comprehensive digital moisture profiling, laser grade leveling, and acoustic decoupling to ensure your floors remain dead flat, quiet, and stunning for decades.
+              At NOVENTRL, we know that breathtaking floors begin beneath the surface. While typical contractors rush to lay planks over irregular subfloors, our master installers conduct comprehensive digital moisture profiling, laser grade leveling, and acoustic decoupling to ensure your floors remain dead flat, quiet, and stunning for decades.
             </p>
             <p>
               Whether you are curating European wide-plank white oak for a custom residence, upgrading to 100% waterproof rigid core luxury vinyl plank (LVP), or reviving historical hardwoods with dustless restoration, we handle furniture moving, existing floor haul-away, and final trim work seamlessly.
@@ -1001,7 +1001,7 @@ const runInit = () => {
                 <div className="testimonial-card">
                   <div className="stars-rating" aria-label="5 stars">★★★★★</div>
                   <blockquote className="testimonial-text">
-                    "Alvoratech replaced 2,200 sq. ft. of old carpet with European White Oak in our open-concept home. The mobile showroom made selecting the right wood stain effortless in our natural sunlight. Their crew showed up at 7:30 sharp, leveled our uneven subfloor, and the finished floor is completely quiet and breathtaking."
+                    "NOVENTRL replaced 2,200 sq. ft. of old carpet with European White Oak in our open-concept home. The mobile showroom made selecting the right wood stain effortless in our natural sunlight. Their crew showed up at 7:30 sharp, leveled our uneven subfloor, and the finished floor is completely quiet and breathtaking."
                   </blockquote>
                   <div className="testimonial-author">
                     <span className="author-name">Jonathan & Claire Sterling</span>
@@ -1015,7 +1015,7 @@ const runInit = () => {
                 <div className="testimonial-card">
                   <div className="stars-rating" aria-label="5 stars">★★★★★</div>
                   <blockquote className="testimonial-text">
-                    "We had our 1920s original oak floors refinished. I was terrified of sawdust settling in my kitchen cabinets, but Alvoratech's dustless sanding system had zero airborne residue! The satin walnut finish brought historical richness back to life. Highly recommend their master installers."
+                    "We had our 1920s original oak floors refinished. I was terrified of sawdust settling in my kitchen cabinets, but NOVENTRL's dustless sanding system had zero airborne residue! The satin walnut finish brought historical richness back to life. Highly recommend their master installers."
                   </blockquote>
                   <div className="testimonial-author">
                     <span className="author-name">Rachel Kensington</span>
@@ -1029,7 +1029,7 @@ const runInit = () => {
                 <div className="testimonial-card">
                   <div className="stars-rating" aria-label="5 stars">★★★★★</div>
                   <blockquote className="testimonial-text">
-                    "With three large golden retrievers, we needed 100% waterproof flooring for our finished walkout basement. Alvoratech installed rigid core LVP with flush stair nosing. It looks exactly like genuine hardwood, has resisted claws and water spills completely, and felt solid underfoot from day one."
+                    "With three large golden retrievers, we needed 100% waterproof flooring for our finished walkout basement. NOVENTRL installed rigid core LVP with flush stair nosing. It looks exactly like genuine hardwood, has resisted claws and water spills completely, and felt solid underfoot from day one."
                   </blockquote>
                   <div className="testimonial-author">
                     <span className="author-name">Michael & Brenda Hayes</span>
@@ -1061,7 +1061,7 @@ const runInit = () => {
       <div className="special-cta-content reveal">
         <h2>Transform Your Home From The Ground Up</h2>
         <p>
-          From sample selection in your living room to precision laser installation and guaranteed lifetime durability. Connect with Alvoratech today for your free on-site design consultation and estimate.
+          From sample selection in your living room to precision laser installation and guaranteed lifetime durability. Connect with NOVENTRL today for your free on-site design consultation and estimate.
         </p>
         <div className="hero-actions" style={{"justifyContent":"center"}}>
           <a href="#contact" className="btn btn-primary btn-lg">Schedule In-Home Estimate</a>
@@ -1083,7 +1083,7 @@ const runInit = () => {
         <div className="contact-grid">
           {/* Left Column: Contact Info Card */}
           <div className="contact-info-card reveal">
-            <h3>Connect With Alvoratech</h3>
+            <h3>Connect With NOVENTRL</h3>
             <p>Ready to select your dream floors? Contact our master estimating and installation team directly via phone, WhatsApp, or email.</p>
 
             <div className="contact-channels">
@@ -1110,7 +1110,7 @@ const runInit = () => {
                 </div>
                 <div className="channel-info">
                   <h4>Email Support</h4>
-                  <a href="mailto:info@Alvoratechhq.com" className="channel-link">info@Alvoratechhq.com</a>
+                  <a href="mailto:info@noventrl.com" className="channel-link">info@noventrl.com</a>
                 </div>
               </div>
 
@@ -1249,7 +1249,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Solid & Engineered Hardwood</h3>
               <p>Premium 7.5" and 9" European White Oak, American Walnut, and Hickory. Precision tongue-and-groove blind nailing and acoustic glue-assist.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Hardwood%20Flooring%20Installation" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Hardwood%20Flooring%20Installation" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Hardwood Quote
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1265,7 +1265,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Luxury Vinyl Plank (LVP / EVP)</h3>
               <p>Commercial-grade 20mil and 30mil wear layers with rigid stone polymer cores (SPC). 100% waterproof, pet-proof, and kid-proof resilience.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Luxury%20Vinyl%20Plank%20(LVP)%20Installation" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Luxury%20Vinyl%20Plank%20(LVP)%20Installation" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request LVP Quote
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1281,7 +1281,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Porcelain, Ceramic & Marble Tile</h3>
               <p>Large-format rectified 24x48 porcelain, herringbone kitchen backsplashes, heated floor membranes, and stain-resistant epoxy grouts.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Tile%20Flooring%20Installation" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Tile%20Flooring%20Installation" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Tile Quote
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1297,7 +1297,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Dustless Sanding & Refinishing</h3>
               <p>Atomic HEPA dust containment removes 99.8% of airborne particulates. Custom on-floor stain sampling and commercial waterborne polyurethanes.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Dustless%20Hardwood%20Refinishing" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Dustless%20Hardwood%20Refinishing" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Refinishing Quote
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1313,7 +1313,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Waterproof Laminate Flooring</h3>
               <p>Next-generation high-density core laminates featuring real wood embossing, deep spill protection, and superior scratch durability for active pets.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Waterproof%20Laminate%20Flooring" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Waterproof%20Laminate%20Flooring" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Laminate Quote
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1329,7 +1329,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Custom Staircases & Moldings</h3>
               <p>Solid bullnose treads, painted or matching wood risers, flush-mount reducers, T-moldings, and handcrafted architectural baseboards.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Custom%20Staircase%20%26%20Trim%20Work" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Custom%20Staircase%20%26%20Trim%20Work" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Staircase Quote
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1345,7 +1345,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Commercial Flooring Solutions</h3>
               <p>Heavy traffic glue-down vinyl plank, acoustic IIC sound-dampening underlayments, resilient sheet flooring, and executive office suites.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Commercial%20Flooring%20Solutions" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Commercial%20Flooring%20Solutions" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Commercial RFP
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1361,7 +1361,7 @@ const runInit = () => {
             <div className="service-content">
               <h3>Subfloor Repair & Self-Leveling</h3>
               <p>Plywood joist leveling, epoxy moisture vapor barriers, crack isolation membranes, and self-leveling cement compounds for dead-flat perfection.</p>
-              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20Alvoratech,%20I'm%20interested%20in%20Subfloor%20Leveling%20%26%20Repair" target="_blank" rel="noopener noreferrer" className="service-cta-link">
+              <a href="https://wa.me/message/RVTZQMFL7I6OH1?text=Hello%20NOVENTRL,%20I'm%20interested%20in%20Subfloor%20Leveling%20%26%20Repair" target="_blank" rel="noopener noreferrer" className="service-cta-link">
                 Request Subfloor Evaluation
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </a>
@@ -1440,7 +1440,7 @@ const runInit = () => {
           {/* Image Column */}
           <div className="about-media reveal">
             <div className="about-image-wrapper">
-              <img src="/flooring/assets/images/floor-about.jpg" alt="Alvoratech master craftsman laying architectural hardwood planks" className="about-image" width="600" height="490" />
+              <img src="/flooring/assets/images/floor-about.jpg" alt="NOVENTRL master craftsman laying architectural hardwood planks" className="about-image" width="600" height="490" />
             </div>
           </div>
 
@@ -1448,7 +1448,7 @@ const runInit = () => {
           <div className="about-content reveal stagger-1">
             <h2>Architectural Precision. <br />Crafted From The Foundation Up.</h2>
             <p>
-              At Alvoratech, we know that breathtaking floors begin beneath the surface. While typical contractors rush to lay planks over irregular subfloors, our master installers conduct comprehensive digital moisture profiling, laser grade leveling, and acoustic decoupling to ensure your floors remain dead flat, quiet, and stunning for decades.
+              At NOVENTRL, we know that breathtaking floors begin beneath the surface. While typical contractors rush to lay planks over irregular subfloors, our master installers conduct comprehensive digital moisture profiling, laser grade leveling, and acoustic decoupling to ensure your floors remain dead flat, quiet, and stunning for decades.
             </p>
             <p>
               Whether you are curating European wide-plank white oak for a custom residence, upgrading to 100% waterproof rigid core luxury vinyl plank (LVP), or reviving historical hardwoods with dustless restoration, we handle furniture moving, existing floor haul-away, and final trim work seamlessly.
@@ -1514,12 +1514,12 @@ const runInit = () => {
         <div className="why-grid">
           {/* Left Media */}
           <div className="why-image-wrapper reveal">
-            <img src="/flooring/assets/images/floor-why.jpg" alt="Alvoratech premium flooring craftsmanship and laser leveling" className="why-image" width="600" height="520" />
+            <img src="/flooring/assets/images/floor-why.jpg" alt="NOVENTRL premium flooring craftsmanship and laser leveling" className="why-image" width="600" height="520" />
           </div>
 
           {/* Right Content */}
           <div className="why-content reveal stagger-1">
-            <h2>Why Homeowners and Designers Trust Alvoratech</h2>
+            <h2>Why Homeowners and Designers Trust NOVENTRL</h2>
             <p>
               We treat floor installation with architectural discipline. From our in-home mobile showroom to our certified dustless containment, your satisfaction is guaranteed.
             </p>
@@ -1602,7 +1602,7 @@ const runInit = () => {
         <div className="section-header reveal">
           <h2>Witness the Power of Professional Flooring</h2>
           <p>
-            Drag the interactive slider handle left and right to inspect real-world floor replacements and dustless refinishing transformations completed by Alvoratech crews.
+            Drag the interactive slider handle left and right to inspect real-world floor replacements and dustless refinishing transformations completed by NOVENTRL crews.
           </p>
         </div>
 
@@ -1619,13 +1619,13 @@ const runInit = () => {
         <div className="ba-slider-container reveal stagger-1" aria-label="Before and after flooring transformation comparison slider">
           {/* After (Background) */}
           <div className="ba-image-wrapper ba-image-after">
-            <img src="/flooring/assets/images/ba-living-after.jpg" alt="Living room with 7.5 inch European White Oak hardwood floor installed by Alvoratech" className="ba-img" />
+            <img src="/flooring/assets/images/ba-living-after.jpg" alt="Living room with 7.5 inch European White Oak hardwood floor installed by NOVENTRL" className="ba-img" />
             <span className="ba-label ba-label-after">AFTER</span>
           </div>
 
           {/* Before (Clipped Foreground) */}
           <div className="ba-image-before">
-            <img src="/flooring/assets/images/ba-living-before.jpg" alt="Living room before Alvoratech flooring installation with old worn carpet" className="ba-img" />
+            <img src="/flooring/assets/images/ba-living-before.jpg" alt="Living room before NOVENTRL flooring installation with old worn carpet" className="ba-img" />
             <span className="ba-label ba-label-before">BEFORE</span>
           </div>
 
@@ -1732,7 +1732,7 @@ const runInit = () => {
     </section>
 
     {/* ==========================================================================
-         10. WHY CHOOSE ALVORATECH SECTION
+         10. WHY CHOOSE NOVENTRL SECTION
          ========================================================================== */}
     <section className="section-padding bg-sand" id="portfolio">
       <div className="container-wide">
@@ -1990,7 +1990,7 @@ const runInit = () => {
         <div className="contact-grid">
           {/* Left Column: Contact Info Card */}
           <div className="contact-info-card reveal">
-            <h3>Connect With Alvoratech</h3>
+            <h3>Connect With NOVENTRL</h3>
             <p>Ready to select your dream floors? Contact our master estimating and installation team directly via phone, WhatsApp, or email.</p>
 
             <div className="contact-channels">
@@ -2017,7 +2017,7 @@ const runInit = () => {
                 </div>
                 <div className="channel-info">
                   <h4>Email Support</h4>
-                  <a href="mailto:info@Alvoratechhq.com" className="channel-link">info@Alvoratechhq.com</a>
+                  <a href="mailto:info@noventrl.com" className="channel-link">info@noventrl.com</a>
                 </div>
               </div>
 
@@ -2150,10 +2150,10 @@ const runInit = () => {
                 <path d="M9 15v6"/>
               </svg>
             </div>
-            <span className="logo-text">ALVORATECH</span>
+            <span className="logo-text">NOVENTRL</span>
           </a>
           <p>
-            Alvoratech is an elite American flooring contractor specializing in solid & engineered hardwood installation, 100% waterproof luxury vinyl plank (LVP), custom architectural tile, and 99.8% dustless hardwood restoration.
+            NOVENTRL is an elite American flooring contractor specializing in solid & engineered hardwood installation, 100% waterproof luxury vinyl plank (LVP), custom architectural tile, and 99.8% dustless hardwood restoration.
           </p>
         </div>
 
@@ -2198,7 +2198,7 @@ const runInit = () => {
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
               <polyline points="22,6 12,13 2,6"></polyline>
             </svg>
-            <a href="mailto:info@Alvoratechhq.com" className="footer-link">info@Alvoratechhq.com</a>
+            <a href="mailto:info@noventrl.com" className="footer-link">info@noventrl.com</a>
           </div>
           <div className="footer-contact-item">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" style={{"color":"var(--color-gold)","flexShrink":"0"}}>
@@ -2311,10 +2311,10 @@ const runInit = () => {
 
       <div className="footer-bottom">
         <div>
-          © 2026 Alvoratech Flooring & Refinishing. All rights reserved.
+          © 2026 NOVENTRL Flooring & Refinishing. All rights reserved.
         </div>
         <div>
-          Alvoratech Demo • Pittsburgh, PA & Surrounding Areas
+          NOVENTRL Demo • Pittsburgh, PA & Surrounding Areas
         </div>
       </div>
     </div>
@@ -2323,7 +2323,7 @@ const runInit = () => {
   {/* ==========================================================================
        19. FIXED FLOATING WHATSAPP BANNER (STRICT: ONLY WHATSAPP ICON & PHONE NUMBER)
        ========================================================================== */}
-  <a href="https://wa.me/message/RVTZQMFL7I6OH1" target="_blank" rel="noopener noreferrer" className="fixed-whatsapp-banner" aria-label="Chat with Alvoratech on WhatsApp">
+  <a href="https://wa.me/message/RVTZQMFL7I6OH1" target="_blank" rel="noopener noreferrer" className="fixed-whatsapp-banner" aria-label="Chat with NOVENTRL on WhatsApp">
     <svg className="fixed-whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
     </svg>

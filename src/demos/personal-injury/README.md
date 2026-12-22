@@ -1,6 +1,6 @@
 # Personal Injury Site
 
-Alvoratech is a static personal injury law practice website design demonstration.
+NOVENTRL is a static personal injury law practice website design demonstration.
 The attorney profile, testimonials, results, achievements, and office location are
 fictional. Contact details intentionally use `********` placeholders. The
 consultation form is client-side only and does not transmit or store information.
